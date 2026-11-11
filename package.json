@@ -1,0 +1,21 @@
+{
+  "name": "listenbrainz-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "University ListenBrainz project foundation",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "db:check": "npm run build && node dist/check-db.js"
+  },
+  "engines": { "node": ">=24" },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "typescript": "^5.9.0"
+  }
+}
