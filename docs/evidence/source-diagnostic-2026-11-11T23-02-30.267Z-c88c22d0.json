@@ -1,0 +1,2233 @@
+{
+  "started_at_utc": "2026-11-11T23:02:30.269Z",
+  "mode": "diagnostic_only_no_publication",
+  "endpoint": "https://api.listenbrainz.org/1/stats/sitewide/artists?count=100&offset=0&range=this_week",
+  "freshness_policy_unchanged": true,
+  "fresh_data_demo_complete": false,
+  "requests": [
+    {
+      "label": "approved_request_repeat",
+      "url": "https://api.listenbrainz.org/1/stats/sitewide/artists?count=100&offset=0&range=this_week",
+      "method": "GET",
+      "request_headers": {
+        "accept": "application/json"
+      },
+      "configured_user_agent_unchanged": true,
+      "request_started_at_utc": "2026-11-11T23:02:30.309Z",
+      "headers_received_at_utc": "2026-11-11T23:02:31.972Z",
+      "response_headers": {
+        "date": "Wed, 11 Nov 2026 23:02:31 GMT",
+        "age": null,
+        "cache-control": "public, max-age=0, s-maxage=300",
+        "expires": null,
+        "etag": null,
+        "last-modified": null,
+        "via": null,
+        "vary": "Accept-Encoding, Cookie",
+        "warning": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-served-by": null,
+        "cf-cache-status": null,
+        "server": "openresty",
+        "content-type": "application/json",
+        "retry-after": null,
+        "x-ratelimit-limit": "30",
+        "x-ratelimit-remaining": "29",
+        "x-ratelimit-reset-in": "10",
+        "x-ratelimit-reset": "1794437830"
+      },
+      "response_completed_at_utc": "2026-11-11T23:02:31.976Z",
+      "http_status": 200,
+      "error_code": null,
+      "retry_after_seconds": 2,
+      "sanitized_response": {
+        "payload": {
+          "artists": [
+            {
+              "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+              "artist_name": "BTS",
+              "listen_count": 508450
+            },
+            {
+              "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+              "artist_name": "Agust D",
+              "listen_count": 80971
+            },
+            {
+              "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+              "artist_name": "Jung Kook",
+              "listen_count": 41615
+            },
+            {
+              "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+              "artist_name": "j‐hope",
+              "listen_count": 33313
+            },
+            {
+              "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+              "artist_name": "Jimin",
+              "listen_count": 32651
+            },
+            {
+              "artist_mbid": "58f1e354-ecbc-4fd3-aa25-97eb1d9bd8b9",
+              "artist_name": "RM",
+              "listen_count": 32001
+            },
+            {
+              "artist_mbid": "e028fab5-39ae-4ed9-b8c2-c4344d88b171",
+              "artist_name": "Die drei ???",
+              "listen_count": 31618
+            },
+            {
+              "artist_mbid": "83096042-3785-481e-8843-dee69f1aad12",
+              "artist_name": "V",
+              "listen_count": 30513
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "BTS",
+              "listen_count": 29531
+            },
+            {
+              "artist_mbid": "09720eec-3871-49d5-932d-eb7542768cd3",
+              "artist_name": "Jin",
+              "listen_count": 29368
+            },
+            {
+              "artist_mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+              "artist_name": "Linkin Park",
+              "listen_count": 26560
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "RM, Youjeen",
+              "listen_count": 23582
+            },
+            {
+              "artist_mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+              "artist_name": "Radiohead",
+              "listen_count": 22735
+            },
+            {
+              "artist_mbid": "355cc194-b8db-4af2-8678-c7ad54213f4b",
+              "artist_name": "Latto",
+              "listen_count": 19490
+            },
+            {
+              "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+              "artist_name": "Taylor Swift",
+              "listen_count": 17100
+            },
+            {
+              "artist_mbid": "164f0d73-1234-4e2c-8743-d77bf2191051",
+              "artist_name": "Ye",
+              "listen_count": 16968
+            },
+            {
+              "artist_mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+              "artist_name": "Fontaines D.C.",
+              "listen_count": 16773
+            },
+            {
+              "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+              "artist_name": "Olivia Rodrigo",
+              "listen_count": 14715
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "RM",
+              "listen_count": 14070
+            },
+            {
+              "artist_mbid": "2a7ef045-ca10-4cb5-8fe9-1f5d38e84bc2",
+              "artist_name": "GloRilla",
+              "listen_count": 13741
+            },
+            {
+              "artist_mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "artist_name": "The Beatles",
+              "listen_count": 13355
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "j-hope, GloRilla",
+              "listen_count": 13321
+            },
+            {
+              "artist_mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+              "artist_name": "Kendrick Lamar",
+              "listen_count": 13239
+            },
+            {
+              "artist_mbid": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
+              "artist_name": "Toby Fox",
+              "listen_count": 13130
+            },
+            {
+              "artist_mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+              "artist_name": "The Weeknd",
+              "listen_count": 13009
+            },
+            {
+              "artist_mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+              "artist_name": "My Chemical Romance",
+              "listen_count": 12464
+            },
+            {
+              "artist_mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+              "artist_name": "Tame Impala",
+              "listen_count": 12443
+            },
+            {
+              "artist_mbid": "a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+              "artist_name": "twenty one pilots",
+              "listen_count": 12278
+            },
+            {
+              "artist_mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+              "artist_name": "Eminem",
+              "listen_count": 11683
+            },
+            {
+              "artist_mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+              "artist_name": "Pink Floyd",
+              "listen_count": 11458
+            },
+            {
+              "artist_mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+              "artist_name": "Charli xcx",
+              "listen_count": 11381
+            },
+            {
+              "artist_mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56",
+              "artist_name": "Daft Punk",
+              "listen_count": 11004
+            },
+            {
+              "artist_mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+              "artist_name": "Drake",
+              "listen_count": 10809
+            },
+            {
+              "artist_mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+              "artist_name": "Arctic Monkeys",
+              "listen_count": 10538
+            },
+            {
+              "artist_mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+              "artist_name": "System of a Down",
+              "listen_count": 10165
+            },
+            {
+              "artist_mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+              "artist_name": "Muse",
+              "listen_count": 10144
+            },
+            {
+              "artist_mbid": "f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+              "artist_name": "Michael Jackson",
+              "listen_count": 9880
+            },
+            {
+              "artist_mbid": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+              "artist_name": "Bring Me the Horizon",
+              "listen_count": 9699
+            },
+            {
+              "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+              "artist_name": "Ariana Grande",
+              "listen_count": 9685
+            },
+            {
+              "artist_mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+              "artist_name": "Gorillaz",
+              "listen_count": 9682
+            },
+            {
+              "artist_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+              "artist_name": "Nirvana",
+              "listen_count": 9519
+            },
+            {
+              "artist_mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
+              "artist_name": "Deftones",
+              "listen_count": 9425
+            },
+            {
+              "artist_mbid": "fac55e3c-d459-45ed-9f9f-f5078d3b3423",
+              "artist_name": "C418",
+              "listen_count": 9295
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "Jung Kook, Latto",
+              "listen_count": 9205
+            },
+            {
+              "artist_mbid": "084308bd-1654-436f-ba03-df6697104e19",
+              "artist_name": "Green Day",
+              "listen_count": 9087
+            },
+            {
+              "artist_mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
+              "artist_name": "underscores",
+              "listen_count": 8804
+            },
+            {
+              "artist_mbid": "69158f97-4c07-4c4e-baf8-4e4ab1ed666e",
+              "artist_name": "Boards of Canada",
+              "listen_count": 8677
+            },
+            {
+              "artist_mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+              "artist_name": "Lady Gaga",
+              "listen_count": 8528
+            },
+            {
+              "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+              "artist_name": "Metallica",
+              "listen_count": 8478
+            },
+            {
+              "artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+              "artist_name": "Billie Eilish",
+              "listen_count": 8448
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "bangtantv",
+              "listen_count": 8375
+            },
+            {
+              "artist_mbid": "e941e097-0f9e-496d-a381-dd74a953682c",
+              "artist_name": "박효신",
+              "listen_count": 8359
+            },
+            {
+              "artist_mbid": "134cb0bc-06fa-42f7-8078-b0c858349975",
+              "artist_name": "Jack Harlow",
+              "listen_count": 8129
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "Jung Kook",
+              "listen_count": 7999
+            },
+            {
+              "artist_mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+              "artist_name": "Coldplay",
+              "listen_count": 7911
+            },
+            {
+              "artist_mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+              "artist_name": "Nine Inch Nails",
+              "listen_count": 7860
+            },
+            {
+              "artist_mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf",
+              "artist_name": "The Cure",
+              "listen_count": 7839
+            },
+            {
+              "artist_mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+              "artist_name": "The Strokes",
+              "listen_count": 7813
+            },
+            {
+              "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+              "artist_name": "Lana Del Rey",
+              "listen_count": 7788
+            },
+            {
+              "artist_mbid": "44cf61b8-5197-448a-b82b-cef6ee89fac5",
+              "artist_name": "Paramore",
+              "listen_count": 7689
+            },
+            {
+              "artist_mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+              "artist_name": "Red Hot Chili Peppers",
+              "listen_count": 7677
+            },
+            {
+              "artist_mbid": "396a9525-0994-4542-b480-c4587feeb476",
+              "artist_name": "Tinashe",
+              "listen_count": 7544
+            },
+            {
+              "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+              "artist_name": "Queen",
+              "listen_count": 7318
+            },
+            {
+              "artist_mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+              "artist_name": "Tyler, The Creator",
+              "listen_count": 7303
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "j-hope",
+              "listen_count": 7261
+            },
+            {
+              "artist_mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
+              "artist_name": "Ninajirachi",
+              "listen_count": 7222
+            },
+            {
+              "artist_mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2",
+              "artist_name": "Tool",
+              "listen_count": 7068
+            },
+            {
+              "artist_mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+              "artist_name": "Sabrina Carpenter",
+              "listen_count": 7006
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "The Avalanches",
+              "listen_count": 6993
+            },
+            {
+              "artist_mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+              "artist_name": "Travis Scott",
+              "listen_count": 6974
+            },
+            {
+              "artist_mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
+              "artist_name": "David Bowie",
+              "listen_count": 6718
+            },
+            {
+              "artist_mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+              "artist_name": "Bad Bunny",
+              "listen_count": 6689
+            },
+            {
+              "artist_mbid": "e134b52f-2e9e-4734-9bc3-bea9648d1fa1",
+              "artist_name": "Ado",
+              "listen_count": 6578
+            },
+            {
+              "artist_mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+              "artist_name": "Madonna",
+              "listen_count": 6501
+            },
+            {
+              "artist_mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+              "artist_name": "Imagine Dragons",
+              "listen_count": 6396
+            },
+            {
+              "artist_mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
+              "artist_name": "Slipknot",
+              "listen_count": 6370
+            },
+            {
+              "artist_mbid": "516cef4d-0718-4007-9939-f9b38af3f784",
+              "artist_name": "Fall Out Boy",
+              "listen_count": 6274
+            },
+            {
+              "artist_mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
+              "artist_name": "Yeat",
+              "listen_count": 6265
+            },
+            {
+              "artist_mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+              "artist_name": "Frank Ocean",
+              "listen_count": 6218
+            },
+            {
+              "artist_mbid": "f22942a1-6f70-4f48-866e-238cb2308fbd",
+              "artist_name": "Aphex Twin",
+              "listen_count": 6179
+            },
+            {
+              "artist_mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+              "artist_name": "ADÉLA",
+              "listen_count": 6166
+            },
+            {
+              "artist_mbid": "bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+              "artist_name": "Fleetwood Mac",
+              "listen_count": 6148
+            },
+            {
+              "artist_mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+              "artist_name": "Slayyyter",
+              "listen_count": 6098
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "V, Park Hyo Shin",
+              "listen_count": 6041
+            },
+            {
+              "artist_mbid": "7441014f-f8f5-494f-81db-ff166fbc078d",
+              "artist_name": "PinkPantheress",
+              "listen_count": 6041
+            },
+            {
+              "artist_mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+              "artist_name": "Magdalena Bay",
+              "listen_count": 5937
+            },
+            {
+              "artist_mbid": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7",
+              "artist_name": "King Gizzard & the Lizard Wizard",
+              "listen_count": 5898
+            },
+            {
+              "artist_mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
+              "artist_name": "Rihanna",
+              "listen_count": 5887
+            },
+            {
+              "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+              "artist_name": "Depeche Mode",
+              "listen_count": 5879
+            },
+            {
+              "artist_mbid": "21a89505-10a9-4ac0-8388-833bc07b9f86",
+              "artist_name": "Laufey",
+              "listen_count": 5827
+            },
+            {
+              "artist_mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+              "artist_name": "Phoebe Bridgers",
+              "listen_count": 5772
+            },
+            {
+              "artist_mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+              "artist_name": "Carly Rae Jepsen",
+              "listen_count": 5740
+            },
+            {
+              "artist_mbid": "8264722b-df00-467a-858e-5c97cda169c9",
+              "artist_name": "Joji",
+              "listen_count": 5680
+            },
+            {
+              "artist_mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+              "artist_name": "Dua Lipa",
+              "listen_count": 5654
+            },
+            {
+              "artist_mbid": "24e1b53c-3085-4581-8472-0b0088d2508c",
+              "artist_name": "Avenged Sevenfold",
+              "listen_count": 5650
+            },
+            {
+              "artist_mbid": "f4b6e451-5dce-4842-a555-f793892299b3",
+              "artist_name": "Jane Remover",
+              "listen_count": 5640
+            },
+            {
+              "artist_mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+              "artist_name": "Future",
+              "listen_count": 5638
+            },
+            {
+              "artist_mbid": "b2d122f9-eadb-4930-a196-8f221eeb0c66",
+              "artist_name": "Rammstein",
+              "listen_count": 5629
+            },
+            {
+              "artist_mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
+              "artist_name": "Foo Fighters",
+              "listen_count": 5617
+            },
+            {
+              "artist_mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+              "artist_name": "Evanescence",
+              "listen_count": 5589
+            }
+          ],
+          "count": 100,
+          "from_ts": 1792368000,
+          "last_updated": 1792810697,
+          "offset": 0,
+          "range": "this_week",
+          "to_ts": 1792972800,
+          "total_artist_count": 587333
+        }
+      },
+      "raw_body_sha256": "a36e0189144a9caeb68e33012dcace82ddd0ba680d51e80281b3a43aef5ae19d",
+      "raw_body_bytes": 10098,
+      "jsonb_sha256": "08bc8f949508ee2646745f270536e2cefef4633f2ae6583103c837f2649f0263",
+      "summary": {
+        "range": "this_week",
+        "count": 100,
+        "offset": 0,
+        "total_artist_count": 587333,
+        "from_ts": 1792368000,
+        "to_ts": 1792972800,
+        "last_updated": 1792810697,
+        "from_utc": "2026-10-19T00:00:00.000Z",
+        "to_utc": "2026-10-26T00:00:00.000Z",
+        "updated_utc": "2026-10-24T02:58:17.000Z",
+        "entry_count": 100,
+        "first_five_artists": [
+          {
+            "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+            "artist_name": "BTS",
+            "listen_count": 508450
+          },
+          {
+            "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+            "artist_name": "Agust D",
+            "listen_count": 80971
+          },
+          {
+            "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+            "artist_name": "Jung Kook",
+            "listen_count": 41615
+          },
+          {
+            "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+            "artist_name": "j‐hope",
+            "listen_count": 33313
+          },
+          {
+            "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+            "artist_name": "Jimin",
+            "listen_count": 32651
+          }
+        ]
+      },
+      "classification": "previous_period"
+    },
+    {
+      "label": "revalidation_requested",
+      "url": "https://api.listenbrainz.org/1/stats/sitewide/artists?count=100&offset=0&range=this_week",
+      "method": "GET",
+      "request_headers": {
+        "accept": "application/json",
+        "cache-control": "no-cache"
+      },
+      "configured_user_agent_unchanged": true,
+      "request_started_at_utc": "2026-11-11T23:02:33.983Z",
+      "headers_received_at_utc": "2026-11-11T23:02:34.111Z",
+      "response_headers": {
+        "date": "Wed, 11 Nov 2026 23:02:33 GMT",
+        "age": null,
+        "cache-control": "public, max-age=0, s-maxage=300",
+        "expires": null,
+        "etag": null,
+        "last-modified": null,
+        "via": null,
+        "vary": "Accept-Encoding, Cookie",
+        "warning": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-served-by": null,
+        "cf-cache-status": null,
+        "server": "openresty",
+        "content-type": "application/json",
+        "retry-after": null,
+        "x-ratelimit-limit": "30",
+        "x-ratelimit-remaining": "29",
+        "x-ratelimit-reset-in": "9",
+        "x-ratelimit-reset": "1794438160"
+      },
+      "response_completed_at_utc": "2026-11-11T23:02:34.113Z",
+      "http_status": 200,
+      "error_code": null,
+      "retry_after_seconds": 2,
+      "sanitized_response": {
+        "payload": {
+          "artists": [
+            {
+              "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+              "artist_name": "BTS",
+              "listen_count": 508450
+            },
+            {
+              "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+              "artist_name": "Agust D",
+              "listen_count": 80971
+            },
+            {
+              "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+              "artist_name": "Jung Kook",
+              "listen_count": 41615
+            },
+            {
+              "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+              "artist_name": "j‐hope",
+              "listen_count": 33313
+            },
+            {
+              "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+              "artist_name": "Jimin",
+              "listen_count": 32651
+            },
+            {
+              "artist_mbid": "58f1e354-ecbc-4fd3-aa25-97eb1d9bd8b9",
+              "artist_name": "RM",
+              "listen_count": 32001
+            },
+            {
+              "artist_mbid": "e028fab5-39ae-4ed9-b8c2-c4344d88b171",
+              "artist_name": "Die drei ???",
+              "listen_count": 31618
+            },
+            {
+              "artist_mbid": "83096042-3785-481e-8843-dee69f1aad12",
+              "artist_name": "V",
+              "listen_count": 30513
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "BTS",
+              "listen_count": 29531
+            },
+            {
+              "artist_mbid": "09720eec-3871-49d5-932d-eb7542768cd3",
+              "artist_name": "Jin",
+              "listen_count": 29368
+            },
+            {
+              "artist_mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+              "artist_name": "Linkin Park",
+              "listen_count": 26560
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "RM, Youjeen",
+              "listen_count": 23582
+            },
+            {
+              "artist_mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+              "artist_name": "Radiohead",
+              "listen_count": 22735
+            },
+            {
+              "artist_mbid": "355cc194-b8db-4af2-8678-c7ad54213f4b",
+              "artist_name": "Latto",
+              "listen_count": 19490
+            },
+            {
+              "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+              "artist_name": "Taylor Swift",
+              "listen_count": 17100
+            },
+            {
+              "artist_mbid": "164f0d73-1234-4e2c-8743-d77bf2191051",
+              "artist_name": "Ye",
+              "listen_count": 16968
+            },
+            {
+              "artist_mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+              "artist_name": "Fontaines D.C.",
+              "listen_count": 16773
+            },
+            {
+              "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+              "artist_name": "Olivia Rodrigo",
+              "listen_count": 14715
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "RM",
+              "listen_count": 14070
+            },
+            {
+              "artist_mbid": "2a7ef045-ca10-4cb5-8fe9-1f5d38e84bc2",
+              "artist_name": "GloRilla",
+              "listen_count": 13741
+            },
+            {
+              "artist_mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "artist_name": "The Beatles",
+              "listen_count": 13355
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "j-hope, GloRilla",
+              "listen_count": 13321
+            },
+            {
+              "artist_mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+              "artist_name": "Kendrick Lamar",
+              "listen_count": 13239
+            },
+            {
+              "artist_mbid": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
+              "artist_name": "Toby Fox",
+              "listen_count": 13130
+            },
+            {
+              "artist_mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+              "artist_name": "The Weeknd",
+              "listen_count": 13009
+            },
+            {
+              "artist_mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+              "artist_name": "My Chemical Romance",
+              "listen_count": 12464
+            },
+            {
+              "artist_mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+              "artist_name": "Tame Impala",
+              "listen_count": 12443
+            },
+            {
+              "artist_mbid": "a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+              "artist_name": "twenty one pilots",
+              "listen_count": 12278
+            },
+            {
+              "artist_mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+              "artist_name": "Eminem",
+              "listen_count": 11683
+            },
+            {
+              "artist_mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+              "artist_name": "Pink Floyd",
+              "listen_count": 11458
+            },
+            {
+              "artist_mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+              "artist_name": "Charli xcx",
+              "listen_count": 11381
+            },
+            {
+              "artist_mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56",
+              "artist_name": "Daft Punk",
+              "listen_count": 11004
+            },
+            {
+              "artist_mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+              "artist_name": "Drake",
+              "listen_count": 10809
+            },
+            {
+              "artist_mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+              "artist_name": "Arctic Monkeys",
+              "listen_count": 10538
+            },
+            {
+              "artist_mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+              "artist_name": "System of a Down",
+              "listen_count": 10165
+            },
+            {
+              "artist_mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+              "artist_name": "Muse",
+              "listen_count": 10144
+            },
+            {
+              "artist_mbid": "f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+              "artist_name": "Michael Jackson",
+              "listen_count": 9880
+            },
+            {
+              "artist_mbid": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+              "artist_name": "Bring Me the Horizon",
+              "listen_count": 9699
+            },
+            {
+              "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+              "artist_name": "Ariana Grande",
+              "listen_count": 9685
+            },
+            {
+              "artist_mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+              "artist_name": "Gorillaz",
+              "listen_count": 9682
+            },
+            {
+              "artist_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+              "artist_name": "Nirvana",
+              "listen_count": 9519
+            },
+            {
+              "artist_mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
+              "artist_name": "Deftones",
+              "listen_count": 9425
+            },
+            {
+              "artist_mbid": "fac55e3c-d459-45ed-9f9f-f5078d3b3423",
+              "artist_name": "C418",
+              "listen_count": 9295
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "Jung Kook, Latto",
+              "listen_count": 9205
+            },
+            {
+              "artist_mbid": "084308bd-1654-436f-ba03-df6697104e19",
+              "artist_name": "Green Day",
+              "listen_count": 9087
+            },
+            {
+              "artist_mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
+              "artist_name": "underscores",
+              "listen_count": 8804
+            },
+            {
+              "artist_mbid": "69158f97-4c07-4c4e-baf8-4e4ab1ed666e",
+              "artist_name": "Boards of Canada",
+              "listen_count": 8677
+            },
+            {
+              "artist_mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+              "artist_name": "Lady Gaga",
+              "listen_count": 8528
+            },
+            {
+              "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+              "artist_name": "Metallica",
+              "listen_count": 8478
+            },
+            {
+              "artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+              "artist_name": "Billie Eilish",
+              "listen_count": 8448
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "bangtantv",
+              "listen_count": 8375
+            },
+            {
+              "artist_mbid": "e941e097-0f9e-496d-a381-dd74a953682c",
+              "artist_name": "박효신",
+              "listen_count": 8359
+            },
+            {
+              "artist_mbid": "134cb0bc-06fa-42f7-8078-b0c858349975",
+              "artist_name": "Jack Harlow",
+              "listen_count": 8129
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "Jung Kook",
+              "listen_count": 7999
+            },
+            {
+              "artist_mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+              "artist_name": "Coldplay",
+              "listen_count": 7911
+            },
+            {
+              "artist_mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+              "artist_name": "Nine Inch Nails",
+              "listen_count": 7860
+            },
+            {
+              "artist_mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf",
+              "artist_name": "The Cure",
+              "listen_count": 7839
+            },
+            {
+              "artist_mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+              "artist_name": "The Strokes",
+              "listen_count": 7813
+            },
+            {
+              "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+              "artist_name": "Lana Del Rey",
+              "listen_count": 7788
+            },
+            {
+              "artist_mbid": "44cf61b8-5197-448a-b82b-cef6ee89fac5",
+              "artist_name": "Paramore",
+              "listen_count": 7689
+            },
+            {
+              "artist_mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+              "artist_name": "Red Hot Chili Peppers",
+              "listen_count": 7677
+            },
+            {
+              "artist_mbid": "396a9525-0994-4542-b480-c4587feeb476",
+              "artist_name": "Tinashe",
+              "listen_count": 7544
+            },
+            {
+              "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+              "artist_name": "Queen",
+              "listen_count": 7318
+            },
+            {
+              "artist_mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+              "artist_name": "Tyler, The Creator",
+              "listen_count": 7303
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "j-hope",
+              "listen_count": 7261
+            },
+            {
+              "artist_mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
+              "artist_name": "Ninajirachi",
+              "listen_count": 7222
+            },
+            {
+              "artist_mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2",
+              "artist_name": "Tool",
+              "listen_count": 7068
+            },
+            {
+              "artist_mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+              "artist_name": "Sabrina Carpenter",
+              "listen_count": 7006
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "The Avalanches",
+              "listen_count": 6993
+            },
+            {
+              "artist_mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+              "artist_name": "Travis Scott",
+              "listen_count": 6974
+            },
+            {
+              "artist_mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
+              "artist_name": "David Bowie",
+              "listen_count": 6718
+            },
+            {
+              "artist_mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+              "artist_name": "Bad Bunny",
+              "listen_count": 6689
+            },
+            {
+              "artist_mbid": "e134b52f-2e9e-4734-9bc3-bea9648d1fa1",
+              "artist_name": "Ado",
+              "listen_count": 6578
+            },
+            {
+              "artist_mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+              "artist_name": "Madonna",
+              "listen_count": 6501
+            },
+            {
+              "artist_mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+              "artist_name": "Imagine Dragons",
+              "listen_count": 6396
+            },
+            {
+              "artist_mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
+              "artist_name": "Slipknot",
+              "listen_count": 6370
+            },
+            {
+              "artist_mbid": "516cef4d-0718-4007-9939-f9b38af3f784",
+              "artist_name": "Fall Out Boy",
+              "listen_count": 6274
+            },
+            {
+              "artist_mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
+              "artist_name": "Yeat",
+              "listen_count": 6265
+            },
+            {
+              "artist_mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+              "artist_name": "Frank Ocean",
+              "listen_count": 6218
+            },
+            {
+              "artist_mbid": "f22942a1-6f70-4f48-866e-238cb2308fbd",
+              "artist_name": "Aphex Twin",
+              "listen_count": 6179
+            },
+            {
+              "artist_mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+              "artist_name": "ADÉLA",
+              "listen_count": 6166
+            },
+            {
+              "artist_mbid": "bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+              "artist_name": "Fleetwood Mac",
+              "listen_count": 6148
+            },
+            {
+              "artist_mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+              "artist_name": "Slayyyter",
+              "listen_count": 6098
+            },
+            {
+              "artist_mbid": null,
+              "artist_name": "V, Park Hyo Shin",
+              "listen_count": 6041
+            },
+            {
+              "artist_mbid": "7441014f-f8f5-494f-81db-ff166fbc078d",
+              "artist_name": "PinkPantheress",
+              "listen_count": 6041
+            },
+            {
+              "artist_mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+              "artist_name": "Magdalena Bay",
+              "listen_count": 5937
+            },
+            {
+              "artist_mbid": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7",
+              "artist_name": "King Gizzard & the Lizard Wizard",
+              "listen_count": 5898
+            },
+            {
+              "artist_mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
+              "artist_name": "Rihanna",
+              "listen_count": 5887
+            },
+            {
+              "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+              "artist_name": "Depeche Mode",
+              "listen_count": 5879
+            },
+            {
+              "artist_mbid": "21a89505-10a9-4ac0-8388-833bc07b9f86",
+              "artist_name": "Laufey",
+              "listen_count": 5827
+            },
+            {
+              "artist_mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+              "artist_name": "Phoebe Bridgers",
+              "listen_count": 5772
+            },
+            {
+              "artist_mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+              "artist_name": "Carly Rae Jepsen",
+              "listen_count": 5740
+            },
+            {
+              "artist_mbid": "8264722b-df00-467a-858e-5c97cda169c9",
+              "artist_name": "Joji",
+              "listen_count": 5680
+            },
+            {
+              "artist_mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+              "artist_name": "Dua Lipa",
+              "listen_count": 5654
+            },
+            {
+              "artist_mbid": "24e1b53c-3085-4581-8472-0b0088d2508c",
+              "artist_name": "Avenged Sevenfold",
+              "listen_count": 5650
+            },
+            {
+              "artist_mbid": "f4b6e451-5dce-4842-a555-f793892299b3",
+              "artist_name": "Jane Remover",
+              "listen_count": 5640
+            },
+            {
+              "artist_mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+              "artist_name": "Future",
+              "listen_count": 5638
+            },
+            {
+              "artist_mbid": "b2d122f9-eadb-4930-a196-8f221eeb0c66",
+              "artist_name": "Rammstein",
+              "listen_count": 5629
+            },
+            {
+              "artist_mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
+              "artist_name": "Foo Fighters",
+              "listen_count": 5617
+            },
+            {
+              "artist_mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+              "artist_name": "Evanescence",
+              "listen_count": 5589
+            }
+          ],
+          "count": 100,
+          "from_ts": 1792368000,
+          "last_updated": 1792810697,
+          "offset": 0,
+          "range": "this_week",
+          "to_ts": 1792972800,
+          "total_artist_count": 587333
+        }
+      },
+      "raw_body_sha256": "a36e0189144a9caeb68e33012dcace82ddd0ba680d51e80281b3a43aef5ae19d",
+      "raw_body_bytes": 10098,
+      "jsonb_sha256": "08bc8f949508ee2646745f270536e2cefef4633f2ae6583103c837f2649f0263",
+      "summary": {
+        "range": "this_week",
+        "count": 100,
+        "offset": 0,
+        "total_artist_count": 587333,
+        "from_ts": 1792368000,
+        "to_ts": 1792972800,
+        "last_updated": 1792810697,
+        "from_utc": "2026-10-19T00:00:00.000Z",
+        "to_utc": "2026-10-26T00:00:00.000Z",
+        "updated_utc": "2026-10-24T02:58:17.000Z",
+        "entry_count": 100,
+        "first_five_artists": [
+          {
+            "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+            "artist_name": "BTS",
+            "listen_count": 508450
+          },
+          {
+            "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+            "artist_name": "Agust D",
+            "listen_count": 80971
+          },
+          {
+            "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+            "artist_name": "Jung Kook",
+            "listen_count": 41615
+          },
+          {
+            "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+            "artist_name": "j‐hope",
+            "listen_count": 33313
+          },
+          {
+            "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+            "artist_name": "Jimin",
+            "listen_count": 32651
+          }
+        ]
+      },
+      "classification": "previous_period"
+    },
+    {
+      "label": "official_service_status",
+      "url": "https://api.listenbrainz.org/1/status/service-status",
+      "method": "GET",
+      "request_headers": {
+        "accept": "application/json"
+      },
+      "configured_user_agent_unchanged": true,
+      "request_started_at_utc": "2026-11-11T23:02:36.123Z",
+      "headers_received_at_utc": "2026-11-11T23:02:36.258Z",
+      "response_headers": {
+        "date": "Wed, 11 Nov 2026 23:02:35 GMT",
+        "age": null,
+        "cache-control": "private",
+        "expires": null,
+        "etag": null,
+        "last-modified": null,
+        "via": null,
+        "vary": "Accept-Encoding, Cookie",
+        "warning": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-served-by": null,
+        "cf-cache-status": null,
+        "server": "openresty",
+        "content-type": "application/json",
+        "retry-after": null,
+        "x-ratelimit-limit": "30",
+        "x-ratelimit-remaining": "28",
+        "x-ratelimit-reset-in": "5",
+        "x-ratelimit-reset": "1794438160"
+      },
+      "response_completed_at_utc": "2026-11-11T23:02:36.260Z",
+      "http_status": 200,
+      "error_code": null,
+      "retry_after_seconds": 2,
+      "sanitized_response": {
+        "dump_age": 82952,
+        "incoming_listen_count": 0,
+        "sitewide_stats_age": 1516622,
+        "stats": [
+          {
+            "age": 1621971,
+            "name": "artists_this_week"
+          },
+          {
+            "age": 1621887,
+            "name": "artist_map_this_week"
+          },
+          {
+            "age": 1621141,
+            "name": "releases_this_week"
+          },
+          {
+            "age": 1619277,
+            "name": "recordings_this_week"
+          },
+          {
+            "age": 1615808,
+            "name": "release_groups_this_week"
+          },
+          {
+            "age": 1609838,
+            "name": "listening_activity_this_week"
+          },
+          {
+            "age": 1627593,
+            "name": "daily_activity_this_week"
+          },
+          {
+            "age": 1627558,
+            "name": "genre_activity_this_week"
+          },
+          {
+            "age": 1627516,
+            "name": "era_activity_this_week"
+          },
+          {
+            "age": 1627460,
+            "name": "artist_evolution_activity_this_week"
+          },
+          {
+            "age": 1624393,
+            "name": "artists_this_month"
+          },
+          {
+            "age": 1624336,
+            "name": "artist_map_this_month"
+          },
+          {
+            "age": 1623891,
+            "name": "releases_this_month"
+          },
+          {
+            "age": 1622947,
+            "name": "recordings_this_month"
+          },
+          {
+            "age": 1622485,
+            "name": "release_groups_this_month"
+          },
+          {
+            "age": 1622391,
+            "name": "listening_activity_this_month"
+          },
+          {
+            "age": 1622356,
+            "name": "daily_activity_this_month"
+          },
+          {
+            "age": 1622311,
+            "name": "genre_activity_this_month"
+          },
+          {
+            "age": 1622273,
+            "name": "era_activity_this_month"
+          },
+          {
+            "age": 1622183,
+            "name": "artist_evolution_activity_this_month"
+          },
+          {
+            "age": 4907634,
+            "name": "artists_this_year"
+          },
+          {
+            "age": 4907461,
+            "name": "artist_map_this_year"
+          },
+          {
+            "age": 4906117,
+            "name": "releases_this_year"
+          },
+          {
+            "age": 4902692,
+            "name": "recordings_this_year"
+          },
+          {
+            "age": 4901451,
+            "name": "release_groups_this_year"
+          },
+          {
+            "age": 4901314,
+            "name": "listening_activity_this_year"
+          },
+          {
+            "age": 4901208,
+            "name": "daily_activity_this_year"
+          },
+          {
+            "age": 4901107,
+            "name": "genre_activity_this_year"
+          },
+          {
+            "age": 4901032,
+            "name": "era_activity_this_year"
+          },
+          {
+            "age": 4900859,
+            "name": "artist_evolution_activity_this_year"
+          },
+          {
+            "age": 1620693,
+            "name": "artists_week"
+          },
+          {
+            "age": 1620641,
+            "name": "artist_map_week"
+          },
+          {
+            "age": 1620456,
+            "name": "releases_week"
+          },
+          {
+            "age": 1620062,
+            "name": "recordings_week"
+          },
+          {
+            "age": 1619874,
+            "name": "release_groups_week"
+          },
+          {
+            "age": 1619833,
+            "name": "listening_activity_week"
+          },
+          {
+            "age": 1619807,
+            "name": "daily_activity_week"
+          },
+          {
+            "age": 1619771,
+            "name": "genre_activity_week"
+          },
+          {
+            "age": 1619730,
+            "name": "era_activity_week"
+          },
+          {
+            "age": 1619248,
+            "name": "artist_evolution_activity_week"
+          },
+          {
+            "age": 1543372,
+            "name": "artists_month"
+          },
+          {
+            "age": 1618637,
+            "name": "artist_map_month"
+          },
+          {
+            "age": 1542902,
+            "name": "releases_month"
+          },
+          {
+            "age": 1541816,
+            "name": "recordings_month"
+          },
+          {
+            "age": 1541343,
+            "name": "release_groups_month"
+          },
+          {
+            "age": 1616213,
+            "name": "listening_activity_month"
+          },
+          {
+            "age": 1616128,
+            "name": "daily_activity_month"
+          },
+          {
+            "age": 1541258,
+            "name": "genre_activity_month"
+          },
+          {
+            "age": 1541199,
+            "name": "era_activity_month"
+          },
+          {
+            "age": 1541109,
+            "name": "artist_evolution_activity_month"
+          },
+          {
+            "age": 1540908,
+            "name": "artists_quarter"
+          },
+          {
+            "age": 1615196,
+            "name": "artist_map_quarter"
+          },
+          {
+            "age": 1540021,
+            "name": "releases_quarter"
+          },
+          {
+            "age": 1538039,
+            "name": "recordings_quarter"
+          },
+          {
+            "age": 1537151,
+            "name": "release_groups_quarter"
+          },
+          {
+            "age": 1610208,
+            "name": "listening_activity_quarter"
+          },
+          {
+            "age": 1610029,
+            "name": "daily_activity_quarter"
+          },
+          {
+            "age": 1537057,
+            "name": "genre_activity_quarter"
+          },
+          {
+            "age": 1536981,
+            "name": "era_activity_quarter"
+          },
+          {
+            "age": 1536906,
+            "name": "artist_evolution_activity_quarter"
+          },
+          {
+            "age": 1536686,
+            "name": "artists_year"
+          },
+          {
+            "age": 1608618,
+            "name": "artist_map_year"
+          },
+          {
+            "age": 1535782,
+            "name": "releases_year"
+          },
+          {
+            "age": 1533722,
+            "name": "recordings_year"
+          },
+          {
+            "age": 1532548,
+            "name": "release_groups_year"
+          },
+          {
+            "age": 1743284,
+            "name": "listening_activity_year"
+          },
+          {
+            "age": 1734974,
+            "name": "daily_activity_year"
+          },
+          {
+            "age": 1532468,
+            "name": "genre_activity_year"
+          },
+          {
+            "age": 1532417,
+            "name": "era_activity_year"
+          },
+          {
+            "age": 1532335,
+            "name": "artist_evolution_activity_year"
+          },
+          {
+            "age": 1531951,
+            "name": "artists_half_yearly"
+          },
+          {
+            "age": 1723560,
+            "name": "artist_map_half_yearly"
+          },
+          {
+            "age": 1530776,
+            "name": "releases_half_yearly"
+          },
+          {
+            "age": 1527977,
+            "name": "recordings_half_yearly"
+          },
+          {
+            "age": 1526805,
+            "name": "release_groups_half_yearly"
+          },
+          {
+            "age": 1723302,
+            "name": "listening_activity_half_yearly"
+          },
+          {
+            "age": 1723297,
+            "name": "daily_activity_half_yearly"
+          },
+          {
+            "age": 1526701,
+            "name": "genre_activity_half_yearly"
+          },
+          {
+            "age": 1526631,
+            "name": "era_activity_half_yearly"
+          },
+          {
+            "age": 1526545,
+            "name": "artist_evolution_activity_half_yearly"
+          },
+          {
+            "age": 1526024,
+            "name": "artists_all_time"
+          },
+          {
+            "age": 1723278,
+            "name": "artist_map_all_time"
+          },
+          {
+            "age": 1523710,
+            "name": "releases_all_time"
+          },
+          {
+            "age": 1519049,
+            "name": "recordings_all_time"
+          },
+          {
+            "age": 1516975,
+            "name": "release_groups_all_time"
+          },
+          {
+            "age": 1723275,
+            "name": "listening_activity_all_time"
+          },
+          {
+            "age": 1723274,
+            "name": "daily_activity_all_time"
+          },
+          {
+            "age": 1516832,
+            "name": "genre_activity_all_time"
+          },
+          {
+            "age": 1516740,
+            "name": "era_activity_all_time"
+          },
+          {
+            "age": 1516622,
+            "name": "artist_evolution_activity_all_time"
+          }
+        ],
+        "stats_age": 4907634,
+        "time": 1794438155
+      },
+      "raw_body_sha256": "268e422b4052d638000e61efdff090207f8852ecaa0ce3dec7f744e20fb849fa",
+      "raw_body_bytes": 4410,
+      "jsonb_sha256": "03673824d658283b06a43052a3363a1ff2bf581788134e1eb244a0cdfc8e2b5b"
+    }
+  ],
+  "database_before": {
+    "artists": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "snapshots": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "artist_observations": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "collection_runs": {
+      "rows": 4,
+      "fingerprint": "677376ec3f7f742628361eff45cac3ce"
+    }
+  },
+  "original_run_16": {
+    "run_id": "16",
+    "status": "succeeded",
+    "outcome": "previous_period",
+    "started_at": "2026-11-11T22:58:29.198Z",
+    "finished_at": "2026-11-11T22:58:30.698Z",
+    "http_status": 200,
+    "response_sha256": "08bc8f949508ee2646745f270536e2cefef4633f2ae6583103c837f2649f0263",
+    "response_payload": {
+      "payload": {
+        "count": 100,
+        "range": "this_week",
+        "to_ts": 1792972800,
+        "offset": 0,
+        "artists": [
+          {
+            "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+            "artist_name": "BTS",
+            "listen_count": 508450
+          },
+          {
+            "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+            "artist_name": "Agust D",
+            "listen_count": 80971
+          },
+          {
+            "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+            "artist_name": "Jung Kook",
+            "listen_count": 41615
+          },
+          {
+            "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+            "artist_name": "j‐hope",
+            "listen_count": 33313
+          },
+          {
+            "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+            "artist_name": "Jimin",
+            "listen_count": 32651
+          },
+          {
+            "artist_mbid": "58f1e354-ecbc-4fd3-aa25-97eb1d9bd8b9",
+            "artist_name": "RM",
+            "listen_count": 32001
+          },
+          {
+            "artist_mbid": "e028fab5-39ae-4ed9-b8c2-c4344d88b171",
+            "artist_name": "Die drei ???",
+            "listen_count": 31618
+          },
+          {
+            "artist_mbid": "83096042-3785-481e-8843-dee69f1aad12",
+            "artist_name": "V",
+            "listen_count": 30513
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "BTS",
+            "listen_count": 29531
+          },
+          {
+            "artist_mbid": "09720eec-3871-49d5-932d-eb7542768cd3",
+            "artist_name": "Jin",
+            "listen_count": 29368
+          },
+          {
+            "artist_mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+            "artist_name": "Linkin Park",
+            "listen_count": 26560
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "RM, Youjeen",
+            "listen_count": 23582
+          },
+          {
+            "artist_mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+            "artist_name": "Radiohead",
+            "listen_count": 22735
+          },
+          {
+            "artist_mbid": "355cc194-b8db-4af2-8678-c7ad54213f4b",
+            "artist_name": "Latto",
+            "listen_count": 19490
+          },
+          {
+            "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+            "artist_name": "Taylor Swift",
+            "listen_count": 17100
+          },
+          {
+            "artist_mbid": "164f0d73-1234-4e2c-8743-d77bf2191051",
+            "artist_name": "Ye",
+            "listen_count": 16968
+          },
+          {
+            "artist_mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+            "artist_name": "Fontaines D.C.",
+            "listen_count": 16773
+          },
+          {
+            "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+            "artist_name": "Olivia Rodrigo",
+            "listen_count": 14715
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "RM",
+            "listen_count": 14070
+          },
+          {
+            "artist_mbid": "2a7ef045-ca10-4cb5-8fe9-1f5d38e84bc2",
+            "artist_name": "GloRilla",
+            "listen_count": 13741
+          },
+          {
+            "artist_mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+            "artist_name": "The Beatles",
+            "listen_count": 13355
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "j-hope, GloRilla",
+            "listen_count": 13321
+          },
+          {
+            "artist_mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+            "artist_name": "Kendrick Lamar",
+            "listen_count": 13239
+          },
+          {
+            "artist_mbid": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
+            "artist_name": "Toby Fox",
+            "listen_count": 13130
+          },
+          {
+            "artist_mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+            "artist_name": "The Weeknd",
+            "listen_count": 13009
+          },
+          {
+            "artist_mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+            "artist_name": "My Chemical Romance",
+            "listen_count": 12464
+          },
+          {
+            "artist_mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+            "artist_name": "Tame Impala",
+            "listen_count": 12443
+          },
+          {
+            "artist_mbid": "a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+            "artist_name": "twenty one pilots",
+            "listen_count": 12278
+          },
+          {
+            "artist_mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+            "artist_name": "Eminem",
+            "listen_count": 11683
+          },
+          {
+            "artist_mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+            "artist_name": "Pink Floyd",
+            "listen_count": 11458
+          },
+          {
+            "artist_mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+            "artist_name": "Charli xcx",
+            "listen_count": 11381
+          },
+          {
+            "artist_mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56",
+            "artist_name": "Daft Punk",
+            "listen_count": 11004
+          },
+          {
+            "artist_mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "artist_name": "Drake",
+            "listen_count": 10809
+          },
+          {
+            "artist_mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+            "artist_name": "Arctic Monkeys",
+            "listen_count": 10538
+          },
+          {
+            "artist_mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+            "artist_name": "System of a Down",
+            "listen_count": 10165
+          },
+          {
+            "artist_mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+            "artist_name": "Muse",
+            "listen_count": 10144
+          },
+          {
+            "artist_mbid": "f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+            "artist_name": "Michael Jackson",
+            "listen_count": 9880
+          },
+          {
+            "artist_mbid": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+            "artist_name": "Bring Me the Horizon",
+            "listen_count": 9699
+          },
+          {
+            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+            "artist_name": "Ariana Grande",
+            "listen_count": 9685
+          },
+          {
+            "artist_mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+            "artist_name": "Gorillaz",
+            "listen_count": 9682
+          },
+          {
+            "artist_mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+            "artist_name": "Nirvana",
+            "listen_count": 9519
+          },
+          {
+            "artist_mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
+            "artist_name": "Deftones",
+            "listen_count": 9425
+          },
+          {
+            "artist_mbid": "fac55e3c-d459-45ed-9f9f-f5078d3b3423",
+            "artist_name": "C418",
+            "listen_count": 9295
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "Jung Kook, Latto",
+            "listen_count": 9205
+          },
+          {
+            "artist_mbid": "084308bd-1654-436f-ba03-df6697104e19",
+            "artist_name": "Green Day",
+            "listen_count": 9087
+          },
+          {
+            "artist_mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
+            "artist_name": "underscores",
+            "listen_count": 8804
+          },
+          {
+            "artist_mbid": "69158f97-4c07-4c4e-baf8-4e4ab1ed666e",
+            "artist_name": "Boards of Canada",
+            "listen_count": 8677
+          },
+          {
+            "artist_mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+            "artist_name": "Lady Gaga",
+            "listen_count": 8528
+          },
+          {
+            "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+            "artist_name": "Metallica",
+            "listen_count": 8478
+          },
+          {
+            "artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+            "artist_name": "Billie Eilish",
+            "listen_count": 8448
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "bangtantv",
+            "listen_count": 8375
+          },
+          {
+            "artist_mbid": "e941e097-0f9e-496d-a381-dd74a953682c",
+            "artist_name": "박효신",
+            "listen_count": 8359
+          },
+          {
+            "artist_mbid": "134cb0bc-06fa-42f7-8078-b0c858349975",
+            "artist_name": "Jack Harlow",
+            "listen_count": 8129
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "Jung Kook",
+            "listen_count": 7999
+          },
+          {
+            "artist_mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+            "artist_name": "Coldplay",
+            "listen_count": 7911
+          },
+          {
+            "artist_mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+            "artist_name": "Nine Inch Nails",
+            "listen_count": 7860
+          },
+          {
+            "artist_mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf",
+            "artist_name": "The Cure",
+            "listen_count": 7839
+          },
+          {
+            "artist_mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+            "artist_name": "The Strokes",
+            "listen_count": 7813
+          },
+          {
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "artist_name": "Lana Del Rey",
+            "listen_count": 7788
+          },
+          {
+            "artist_mbid": "44cf61b8-5197-448a-b82b-cef6ee89fac5",
+            "artist_name": "Paramore",
+            "listen_count": 7689
+          },
+          {
+            "artist_mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+            "artist_name": "Red Hot Chili Peppers",
+            "listen_count": 7677
+          },
+          {
+            "artist_mbid": "396a9525-0994-4542-b480-c4587feeb476",
+            "artist_name": "Tinashe",
+            "listen_count": 7544
+          },
+          {
+            "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+            "artist_name": "Queen",
+            "listen_count": 7318
+          },
+          {
+            "artist_mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+            "artist_name": "Tyler, The Creator",
+            "listen_count": 7303
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "j-hope",
+            "listen_count": 7261
+          },
+          {
+            "artist_mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
+            "artist_name": "Ninajirachi",
+            "listen_count": 7222
+          },
+          {
+            "artist_mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2",
+            "artist_name": "Tool",
+            "listen_count": 7068
+          },
+          {
+            "artist_mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+            "artist_name": "Sabrina Carpenter",
+            "listen_count": 7006
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "The Avalanches",
+            "listen_count": 6993
+          },
+          {
+            "artist_mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+            "artist_name": "Travis Scott",
+            "listen_count": 6974
+          },
+          {
+            "artist_mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
+            "artist_name": "David Bowie",
+            "listen_count": 6718
+          },
+          {
+            "artist_mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+            "artist_name": "Bad Bunny",
+            "listen_count": 6689
+          },
+          {
+            "artist_mbid": "e134b52f-2e9e-4734-9bc3-bea9648d1fa1",
+            "artist_name": "Ado",
+            "listen_count": 6578
+          },
+          {
+            "artist_mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+            "artist_name": "Madonna",
+            "listen_count": 6501
+          },
+          {
+            "artist_mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+            "artist_name": "Imagine Dragons",
+            "listen_count": 6396
+          },
+          {
+            "artist_mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
+            "artist_name": "Slipknot",
+            "listen_count": 6370
+          },
+          {
+            "artist_mbid": "516cef4d-0718-4007-9939-f9b38af3f784",
+            "artist_name": "Fall Out Boy",
+            "listen_count": 6274
+          },
+          {
+            "artist_mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
+            "artist_name": "Yeat",
+            "listen_count": 6265
+          },
+          {
+            "artist_mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+            "artist_name": "Frank Ocean",
+            "listen_count": 6218
+          },
+          {
+            "artist_mbid": "f22942a1-6f70-4f48-866e-238cb2308fbd",
+            "artist_name": "Aphex Twin",
+            "listen_count": 6179
+          },
+          {
+            "artist_mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+            "artist_name": "ADÉLA",
+            "listen_count": 6166
+          },
+          {
+            "artist_mbid": "bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+            "artist_name": "Fleetwood Mac",
+            "listen_count": 6148
+          },
+          {
+            "artist_mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+            "artist_name": "Slayyyter",
+            "listen_count": 6098
+          },
+          {
+            "artist_mbid": null,
+            "artist_name": "V, Park Hyo Shin",
+            "listen_count": 6041
+          },
+          {
+            "artist_mbid": "7441014f-f8f5-494f-81db-ff166fbc078d",
+            "artist_name": "PinkPantheress",
+            "listen_count": 6041
+          },
+          {
+            "artist_mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+            "artist_name": "Magdalena Bay",
+            "listen_count": 5937
+          },
+          {
+            "artist_mbid": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7",
+            "artist_name": "King Gizzard & the Lizard Wizard",
+            "listen_count": 5898
+          },
+          {
+            "artist_mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
+            "artist_name": "Rihanna",
+            "listen_count": 5887
+          },
+          {
+            "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+            "artist_name": "Depeche Mode",
+            "listen_count": 5879
+          },
+          {
+            "artist_mbid": "21a89505-10a9-4ac0-8388-833bc07b9f86",
+            "artist_name": "Laufey",
+            "listen_count": 5827
+          },
+          {
+            "artist_mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+            "artist_name": "Phoebe Bridgers",
+            "listen_count": 5772
+          },
+          {
+            "artist_mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+            "artist_name": "Carly Rae Jepsen",
+            "listen_count": 5740
+          },
+          {
+            "artist_mbid": "8264722b-df00-467a-858e-5c97cda169c9",
+            "artist_name": "Joji",
+            "listen_count": 5680
+          },
+          {
+            "artist_mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+            "artist_name": "Dua Lipa",
+            "listen_count": 5654
+          },
+          {
+            "artist_mbid": "24e1b53c-3085-4581-8472-0b0088d2508c",
+            "artist_name": "Avenged Sevenfold",
+            "listen_count": 5650
+          },
+          {
+            "artist_mbid": "f4b6e451-5dce-4842-a555-f793892299b3",
+            "artist_name": "Jane Remover",
+            "listen_count": 5640
+          },
+          {
+            "artist_mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "artist_name": "Future",
+            "listen_count": 5638
+          },
+          {
+            "artist_mbid": "b2d122f9-eadb-4930-a196-8f221eeb0c66",
+            "artist_name": "Rammstein",
+            "listen_count": 5629
+          },
+          {
+            "artist_mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
+            "artist_name": "Foo Fighters",
+            "listen_count": 5617
+          },
+          {
+            "artist_mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+            "artist_name": "Evanescence",
+            "listen_count": 5589
+          }
+        ],
+        "from_ts": 1792368000,
+        "last_updated": 1792810697,
+        "total_artist_count": 587333
+      }
+    },
+    "snapshot_id": null
+  },
+  "original_run_16_summary": {
+    "range": "this_week",
+    "count": 100,
+    "offset": 0,
+    "total_artist_count": 587333,
+    "from_ts": 1792368000,
+    "to_ts": 1792972800,
+    "last_updated": 1792810697,
+    "from_utc": "2026-10-19T00:00:00.000Z",
+    "to_utc": "2026-10-26T00:00:00.000Z",
+    "updated_utc": "2026-10-24T02:58:17.000Z",
+    "entry_count": 100,
+    "first_five_artists": [
+      {
+        "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+        "artist_name": "BTS",
+        "listen_count": 508450
+      },
+      {
+        "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+        "artist_name": "Agust D",
+        "listen_count": 80971
+      },
+      {
+        "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+        "artist_name": "Jung Kook",
+        "listen_count": 41615
+      },
+      {
+        "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+        "artist_name": "j‐hope",
+        "listen_count": 33313
+      },
+      {
+        "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+        "artist_name": "Jimin",
+        "listen_count": 32651
+      }
+    ]
+  },
+  "comparison": {
+    "normal_equals_no_cache_jsonb": true,
+    "normal_equals_no_cache_bytes": true,
+    "normal_equals_run_16_jsonb": true,
+    "no_cache_equals_run_16_jsonb": true,
+    "no_cache_does_not_guarantee_revalidation": true
+  },
+  "database_after": {
+    "artists": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "snapshots": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "artist_observations": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "collection_runs": {
+      "rows": 4,
+      "fingerprint": "677376ec3f7f742628361eff45cac3ce"
+    }
+  },
+  "database_after_committed_view": {
+    "artists": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "snapshots": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "artist_observations": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "collection_runs": {
+      "rows": 4,
+      "fingerprint": "677376ec3f7f742628361eff45cac3ce"
+    }
+  },
+  "original_rows_unchanged": true,
+  "finished_at_utc": "2026-11-11T23:02:36.270Z"
+}

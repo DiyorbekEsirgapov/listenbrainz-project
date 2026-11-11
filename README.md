@@ -5,6 +5,9 @@ Checkpoint 1 database schema, aligned with the approved collection rules by
 migration 002, plus a manual sitewide artist collector. No dashboard or
 machine-learning models are implemented.
 
+Submission overview: [Checkpoint 1](docs/checkpoints/checkpoint-1.md), including
+setup/retrieval commands, verified results and the incomplete fresh-data demo.
+
 ## Requirements
 
 - Node.js 24 or newer and npm
@@ -441,6 +444,18 @@ that ListenBrainz is globally down. Live duplicate publication could not be
 exercised without a response; repeats and revisions passed isolated tests.
 
 The dated assistance record is [docs/ai-use/2026-11-12.md](docs/ai-use/2026-11-12.md).
+
+The later hotspot/source diagnostic is recorded in the
+[12 November evidence log](docs/evidence/2026-11-12-source-diagnostic.md).
+Connectivity recovered, but both the exact request and a `Cache-Control: no-cache`
+diagnostic returned the same previous-period October report. Run 16's full
+100-entry response remains retrievable from PostgreSQL. No diagnostic created a
+published snapshot, and the **fresh-data demonstration remains incomplete**.
+
+```powershell
+# Read run 16 and its first five artists without making HTTP requests:
+npm.cmd run source:diagnose -- --inspect-only
+```
 
 ## Credentials and version control
 

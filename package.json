@@ -13,7 +13,8 @@
     "collect:once": "npm run build && node dist/collector-cli.js collect",
     "snapshot:latest": "npm run build && node dist/collector-cli.js latest",
     "test:collector": "npm run build && node --test dist/tests/collector.test.js",
-    "secrets:check": "node scripts/check-secrets.cjs"
+    "secrets:check": "node scripts/check-secrets.cjs",
+    "source:diagnose": "npm run build && node dist/diagnose-source.js"
   },
   "engines": { "node": ">=24" },
   "dependencies": {

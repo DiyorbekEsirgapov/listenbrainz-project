@@ -1,0 +1,129 @@
+{
+  "recorded_at_utc": "2026-11-11T23:17:52.746Z",
+  "submission_date_timezone": "Asia/Tashkent",
+  "scope": "Checkpoint 1 submission verification; no HTTP requests; no data writes",
+  "checks_observed_in_this_submission_session": [
+    {
+      "command": "npm.cmd run check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run build",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run test:collector",
+      "result": "passed",
+      "tests": 22,
+      "failures": 0,
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run db:verify",
+      "result": "passed",
+      "schema_checks": 80,
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run db:migrate",
+      "result": "both applied migrations skipped",
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run db:check",
+      "result": "connected to listenbrainz_project as listenbrainz_app",
+      "exit_code": 0
+    },
+    {
+      "command": "npm.cmd run source:diagnose -- --inspect-only",
+      "result": "run 16 retrieved with 100 entries and first five",
+      "exit_code": 0
+    }
+  ],
+  "domain_tables": {
+    "artists": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "snapshots": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "artist_observations": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "collection_runs": {
+      "rows": 4,
+      "fingerprint": "677376ec3f7f742628361eff45cac3ce"
+    }
+  },
+  "original_diagnostic_data_fingerprints_still_match": true,
+  "migrations": [
+    {
+      "version": "001_initial_schema.sql",
+      "checksum": "99b316720bce123a21adcd20c356c48d7155bc6dc45f641887ac29c6a277fe91",
+      "applied_at": "2026-11-11T19:33:17.214Z"
+    },
+    {
+      "version": "002_collection_rules.sql",
+      "checksum": "ab6df82f8b108364c3bda4d535ee2760673e52b22267ad6bf134986aa2a0f797",
+      "applied_at": "2026-11-11T22:30:15.220Z"
+    }
+  ],
+  "run_16": {
+    "run_id": "16",
+    "status": "succeeded",
+    "outcome": "previous_period",
+    "started_at": "2026-11-11T22:58:29.198Z",
+    "finished_at": "2026-11-11T22:58:30.698Z",
+    "http_status": 200,
+    "snapshot_id": null,
+    "response_sha256": "08bc8f949508ee2646745f270536e2cefef4633f2ae6583103c837f2649f0263"
+  },
+  "source_metadata": {
+    "range": "this_week",
+    "from_ts": 1792368000,
+    "to_ts": 1792972800,
+    "last_updated": 1792810697,
+    "from_utc": "2026-10-19T00:00:00.000Z",
+    "to_utc": "2026-10-26T00:00:00.000Z",
+    "updated_utc": "2026-10-24T02:58:17.000Z",
+    "entry_count": 100
+  },
+  "first_five_artists": [
+    {
+      "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+      "artist_name": "BTS",
+      "listen_count": 508450
+    },
+    {
+      "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+      "artist_name": "Agust D",
+      "listen_count": 80971
+    },
+    {
+      "artist_mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+      "artist_name": "Jung Kook",
+      "listen_count": 41615
+    },
+    {
+      "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+      "artist_name": "j‐hope",
+      "listen_count": 33313
+    },
+    {
+      "artist_mbid": "d2582c77-6b0f-4b2f-802f-8f3cad1a5fec",
+      "artist_name": "Jimin",
+      "listen_count": 32651
+    }
+  ],
+  "repository_response_evidence": {
+    "path": "docs/evidence/source-diagnostic-2026-11-11T23-02-30.267Z-c88c22d0.json",
+    "file_sha256": "86123449e705d69897867a3d464e285dac625d363ff8c5bfb1884d0295afd9ae",
+    "database_payload_matches_repository_copy": true
+  },
+  "fresh_data_demonstration_complete": false
+}
