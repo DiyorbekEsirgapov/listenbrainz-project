@@ -6,6 +6,7 @@ dist/
 !.env.example
 *.log
 responses/
+.collector-cooldown.json*
 .DS_Store
 Thumbs.db
 

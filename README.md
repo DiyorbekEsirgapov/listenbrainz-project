@@ -2,8 +2,8 @@
 
 This repository contains the Node.js, TypeScript, and PostgreSQL foundation and
 Checkpoint 1 database schema, aligned with the approved collection rules by
-migration 002. No collector, dashboard, or machine-learning models
-are implemented yet.
+migration 002, plus a manual sitewide artist collector. No dashboard or
+machine-learning models are implemented.
 
 ## Requirements
 
@@ -99,17 +99,19 @@ for tied ranks. Two unresolved rows may have the same name.
 Duplicate non-null MBIDs are detected by `npm.cmd run db:inspect`, grouped by
 snapshot with their observation IDs. There is deliberately **no partial unique
 index** on `(snapshot_id, artist_mbid)`: it would reject duplicate source rows
-and prevent preserving the exact list positions. The future collector must
-validate these duplicates and retain/report the evidence rather than silently
-merge them. The immutable source payload remains available for comparison.
+and prevent preserving the exact list positions. The collector flags these
+duplicates in its output and preserves all positions rather than silently
+merging them. The immutable source payload remains available for comparison.
 
 ### Source identity and time
 
 `source`, `scope`, and `report_type` identify the report context. For example,
 use a consistent source key such as `listenbrainz`, a scope such as
 `user:alice` or `global`, and a report type such as `top_artists:month`.
-These are storage examples; no endpoint or collection workflow is implemented.
-Use stable keys consistently when a collector is designed.
+These are generic storage examples. The implemented endpoint uses source
+`listenbrainz`, scope `sitewide`, and report type
+`artists:this_week:count=100:offset=0`, including pagination in the identity
+context so a differently sized page cannot be mistaken for this report.
 
 - `source_period_start` and `source_period_end` preserve the source's reporting
   boundaries. Both are required for published snapshots, and the end must be
@@ -123,12 +125,12 @@ Use stable keys consistently when a collector is designed.
 
 All time columns use `timestamptz`, which represents an instant independently
 of the session's display timezone. Convert source Unix timestamps correctly
-when collection is implemented. Preserve the source's inclusive/exclusive
+when collecting. Preserve the source's inclusive/exclusive
 boundary meaning; this schema does not add a second or guess an unknown date.
-Record that endpoint-specific meaning in the future collector's documentation.
+The collector stores these values without changing the boundary seconds.
 In particular, `to_ts` is a source reporting boundary, not an exact timestamp
 of the latest included listen. Collection time need not fall inside the period.
-Freshness and previous-period classification belong to the future collector;
+Freshness and previous-period classification belong to the collector;
 there is no database check based on the current clock.
 
 ### Duplicate protection and attempt history
@@ -151,8 +153,8 @@ required, so missing metadata cannot bypass uniqueness.
 | New source update timestamp | A new snapshot is allowed even when the content hash is unchanged. |
 
 Both identical and changed-content inserts under an existing identity are
-rejected by the unique constraint. The future collector must look up the
-existing snapshot and compare hashes to classify the response; the constraint
+rejected by the unique constraint. The collector looks up the
+existing snapshot and compares hashes to classify the response; the constraint
 does not itself perform fetching or choose a collection outcome.
 The stored payload should be the source response, without locally generated
 fetch timestamps or transport metadata. A `BEFORE UPDATE OR DELETE` trigger
@@ -162,8 +164,8 @@ This is protection against ordinary row writes, not against a database owner
 deliberately disabling triggers or using administrative DDL. The schema checks
 test rejected payload/metadata updates and deletion of an unreferenced fixture.
 
-The future collector should reuse the existing snapshot after a duplicate
-conflict and insert a separate successful `collection_runs` row. The database
+The collector reuses the existing snapshot after a duplicate conflict and
+records a separate successful `collection_runs` row. The database
 permits multiple runs for one snapshot and rejects links to a snapshot with a
 different source/scope/report type. **Status** describes lifecycle;
 **outcome** describes the classified result:
@@ -192,17 +194,18 @@ does not necessarily mean a new snapshot was published.
   calculates the response hash using the same canonical `jsonb` algorithm as
   snapshots, overriding a supplied hash. A revised response can be retained
   here without changing the original snapshot. Any JSON shape is allowed for
-  diagnostic purposes; a future collector must validate the source schema.
+  diagnostic purposes; the collector validates the source schema before publication.
 - `raw_response_path`: optional relative local path below `responses/`.
   Paths with URLs, drive prefixes, queries, traversal, or empty path segments
   are rejected. `responses/` is ignored by Git. A path is a reference, not file
-  storage: the future collector must actually write and retain that file.
+  storage: any code using this option must actually write and retain that file.
+  This collector uses database evidence instead of response files.
 - `http_status`: optional integer from 100 through 599. It can be absent for
   a timeout or other failure before an HTTP response exists.
 
 For valid JSON, use the database's canonical JSON hash for comparisons, not a
 hash of differently formatted JSON bytes. For unparseable diagnostic responses,
-a future collector may supply a raw-byte hash; those hashes are not comparable
+another collector may supply a raw-byte hash; those hashes are not comparable
 to published JSON hashes. Revision records must retain JSON or a file path;
 hash-only revision records are rejected. Equal/different hashes do not prove
 that an outcome was classified correctly by a collector; link context, source
@@ -212,8 +215,10 @@ Never put authorization headers, cookies, passwords, API tokens, request URLs
 with secrets, or connection strings into diagnostic fields/files. Persist only
 sanitized response evidence and short error codes, using generated filenames.
 Path validation prevents credential-bearing URLs; it cannot inspect or sanitize
-the contents of a file or arbitrary JSON. That responsibility belongs to future
-collection code. No response files or collector have been implemented here.
+the contents of a file or arbitrary JSON. The collector redacts known credential
+keys/patterns and configured secret values before database storage; no heuristic
+can guarantee recognition of every possible secret. It sends no credentials to
+this fixed public endpoint. No local response files are used.
 
 Finish times cannot precede start times. Store sanitized error codes, not
 credentials or raw exception dumps. Referenced artists and snapshots cannot
@@ -281,13 +286,159 @@ The application role needs schema-creation permission in this local database.
 `db:inspect` is read-only and reports counts, identity conflicts, invalid reporting
 metadata, and duplicate resolved MBIDs without dumping source response bodies.
 
-Validation on 2026-11-12: **80 checks passed**. The live preflight found zero rows
+Schema-phase validation on 2026-11-12: **80 checks passed**. The preflight found zero rows
 in all four domain tables and no conflicts. Migration 002 applied successfully;
 a second migration run skipped both applied files. Populated legacy-data
 preservation was tested in isolation, and the live runner's before/after original
 column fingerprints matched. TypeScript compilation and connection checks passed.
 Existing `.env`, `.env.example`, database credentials, and setup configuration
-were preserved. No source data has been collected.
+were preserved. The collector results below describe the later live attempts.
+
+## Manual Checkpoint 1 collector
+
+The single fixed endpoint is:
+
+```text
+https://api.listenbrainz.org/1/stats/sitewide/artists?count=100&offset=0&range=this_week
+```
+
+See ListenBrainz's [sitewide statistics contract](https://listenbrainz.readthedocs.io/en/latest/users/api/statistics.html#sitewide-statistics)
+and [User-Agent/rate-limit rules](https://listenbrainz.readthedocs.io/en/latest/users/api/index.html).
+The endpoint is public; do not add an authorization token to use this collector.
+
+### Configuration and commands
+
+Keep the existing PostgreSQL settings in `.env`. Add a real contact email or
+public contact URL as `LB_CONTACT`; it is transmitted to ListenBrainz with
+each request. The local setup uses `https://github.com/DiyorbekEsirgapov`, the
+authenticated maintainer's public profile, as the default chosen for the live
+run. Replace it if another monitored contact is preferred. `.env.example`
+contains a placeholder, not a working contact. Placeholder contacts, header
+injection, and contact URLs containing credentials or queries are rejected.
+
+```dotenv
+LB_CONTACT=replace_with_your_real_contact
+LB_TIMEOUT_MS=20000
+LB_MAX_AGE_HOURS=48
+```
+
+The User-Agent format is `ListenBrainzUniversityProject/0.2.0 (contact)`.
+Timeout is bounded to 100–60000 ms; the freshness limit is 1–168 hours.
+These settings are validated before a network call. No new dependencies or
+schema changes beyond applied migrations 001/002 are required.
+
+```powershell
+npm.cmd run collect:once
+npm.cmd run snapshot:latest
+npm.cmd run test:collector
+```
+
+`collect:once` makes at most one HTTP request. Its JSON output identifies the
+run, outcome, optional snapshot ID, reporting boundaries/update time, entry
+count, missing-MBID count, and duplicate non-null MBIDs when a valid report
+arrives. Duplicate MBIDs are warnings; they do not erase the source entries.
+`snapshot:latest` orders saved snapshots by source period and update time,
+then shows collection time, entry count, and the first five original positions.
+It also shows the latest run, so a later failed collection cannot conceal the
+last successful saved report. If nothing was published it returns
+`latest_published_snapshot: null`, rather than fabricating a snapshot.
+`listen_count` is returned as a string by PostgreSQL's bigint driver to avoid
+JavaScript precision loss.
+
+### Flow and classification policy
+
+1. Validate configuration and record a `running` attempt. A database session
+   advisory lock serializes this collector's calls and publication decisions.
+2. Honor a minimum interval after the last attempt and any saved server cooldown.
+   Make one HTTPS GET without redirects or authorization headers, with a timeout
+   covering the response and a 2 MiB body limit. There are no hidden retries.
+3. Parse and validate the object/payload, `range=this_week`, `offset=0`, at most
+   100 artists, response count equal to list length, total count at least that
+   count, nonempty names without control characters, safe nonnegative integer
+   listen counts, and optional UUID MBIDs. Missing/null/empty MBIDs remain null.
+   Positions are array positions, starting at 1; tied listen counts are allowed.
+4. Validate source timestamps as positive integer Unix seconds through year
+   9999; require end greater than start and a report interval no longer than
+   seven days. Source start/update timestamps more than five minutes ahead of
+   the collection clock are rejected. A future `to_ts` boundary is allowed.
+   `to_ts` is never treated as an exact most recent listen or used to require
+   the collection instant to lie within the report.
+5. Classify a start before this UTC Monday as `previous_period`, regardless of
+   update age. A non-Monday current-period start is invalid. For the current
+   week, an update older than `LB_MAX_AGE_HOURS` is `stale_response`. An update
+   older than the newest published update in this context is also stale.
+   Otherwise the response is fresh and eligible for identity/hash comparison.
+   UTC Monday and 48 hours are explicit **project policy**, not a guarantee
+   about ListenBrainz delivery timing or a claim that the endpoint is real-time.
+6. For fresh reports, calculate the hash in PostgreSQL with
+   `sha256(convert_to($1::jsonb::text, 'UTF8'))`, exactly like the existing
+   triggers. Same identity/same hash logs `repeated_snapshot`; same identity/
+   different hash logs `revision_detected` with separate response evidence.
+   A genuinely new source update permits a new snapshot, even when artist
+   names and counts have not changed.
+7. Insert a new snapshot, all observations (including unchanged entries), and
+   successful run completion in one transaction. A persistence error rolls
+   back that publication and records `PERSISTENCE_FAILED` separately. Artists
+   are identified by MBID; an existing artist row is not renamed during fetch.
+   Each observation still stores the current source name.
+
+Previous-period/stale responses are diagnostic only and are not first published
+by this collector. They may link to an already saved matching identity. Their
+primary outcome remains the freshness/period classification rather than
+`repeated_snapshot`. Both the raw reporting boundaries and response evidence
+are retained, without pretending a historical report is current. The schema
+does not impose any current-clock constraint.
+
+### Evidence, failures, and rate limits
+
+Every completed attempt stores sanitized evidence in
+`collection_runs.response_payload`. Valid JSON is kept as JSONB; malformed text
+is wrapped as diagnostic JSON with sanitized body text and a raw-text checksum.
+JSONB normalizes formatting and key order, so it is content evidence rather
+than a byte-for-byte HTTP capture. Revision content remains on its run; snapshot
+rows are never updated. Oversized or interrupted responses are not retained in
+full; the failure outcome/error code records why no complete body was available.
+Request headers, environment configuration, and raw exception objects are not
+stored. Known credential keys, recognizable token patterns, and configured
+secret values are redacted. There is no dependence on ignored response files.
+
+HTTP failures, including 429, and transport/timeouts use `request_failed`, a
+nullable HTTP status, and a short code. HTTP 204 means no usable report here;
+it is not published. Invalid JSON/shape/values use `invalid_response`. Failed
+attempts exit nonzero. Diagnostic stale/previous/revision outcomes exit zero
+because processing succeeded; inspect `outcome` before treating a run as fresh.
+If the database becomes unavailable, a completion record cannot be guaranteed;
+a previously inserted `running` row is preserved for investigation.
+
+`Retry-After` and exhausted `X-RateLimit-*` windows govern the next call.
+`.collector-cooldown.json` stores only the next permitted request instant and
+is ignored by Git; response evidence remains in PostgreSQL. The lock and recent
+database run times also enforce a minimum interval across manual commands.
+Short cooldowns wait at most 30 seconds. A longer one records
+`RATE_LIMIT_COOLDOWN`, reports `retry_at`, and sends no request; run manually
+after that time. Corrupt/unwritable cooldown state fails closed. Keep this state
+file when restarting the collector to retain cooldowns from successful exhausted
+responses. Absurd server delays are bounded to one year to avoid timer overflow.
+
+### Tests and actual live result (2026-11-12)
+
+`test:collector` passed **22 tests**, covering valid and malformed responses,
+safe error reporting, real abort-signal timeout handling, rate limits, canonical
+JSONB repeat comparison, atomic persistence/rollback, unchanged artists in a new
+update, revision evidence, and concurrent publication. Integration tests create
+only a random `collector_test_<UUID>` schema, set its search path, and clean up
+that exact schema in `finally`. They do not delete genuine records. Genuine
+table counts are compared before/after. The 80 existing schema checks also pass.
+
+Two actual collection attempts were retained: runs **13** and **14**. Both
+failed before an HTTP response. A separate transport diagnostic identified
+`ECONNRESET`; the improved collector records `NETWORK_ECONNRESET` on run 14.
+Retrieval returned no published snapshot and the failed run metadata. Final
+genuine counts were 0 artists, 0 snapshots, 0 observations, and 2 collection
+runs. Live freshness, artist count and first-five artists could not be assessed.
+This demonstrates unavailability from this execution environment, not proof
+that ListenBrainz is globally down. Live duplicate publication could not be
+exercised without a response; repeats and revisions passed isolated tests.
 
 The dated assistance record is [docs/ai-use/2026-11-12.md](docs/ai-use/2026-11-12.md).
 
