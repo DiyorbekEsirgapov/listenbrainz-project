@@ -5,6 +5,7 @@ dist/
 .env.*
 !.env.example
 *.log
+responses/
 .DS_Store
 Thumbs.db
 

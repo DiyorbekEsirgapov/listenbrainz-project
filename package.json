@@ -6,7 +6,10 @@
   "scripts": {
     "build": "tsc",
     "check": "tsc --noEmit",
-    "db:check": "npm run build && node dist/check-db.js"
+    "db:check": "npm run build && node dist/check-db.js",
+    "db:migrate": "npm run build && node dist/migrate.js",
+    "db:verify": "npm run build && node dist/verify-schema.js",
+    "db:inspect": "npm run build && node dist/inspect-schema.js"
   },
   "engines": { "node": ">=24" },
   "dependencies": {
