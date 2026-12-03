@@ -1,2 +1,3 @@
 # Evidence file checksums refer to exact bytes, including on Windows checkouts.
 docs/evidence/*.json -text
+docs/pilot/*.json -text

@@ -1,0 +1,65 @@
+{
+  "reviewed_at_utc": "2026-12-02T17:26:17.092Z",
+  "database_read_only": true,
+  "no_collection_or_assessed_collection_started": true,
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "collector_tests": 22,
+    "pilot_synthetic_tests": 12,
+    "schema_checks": 80,
+    "all_original_record_fingerprints_unchanged": true,
+    "request_jsonb_hashes": {
+      "checked": 744,
+      "mismatches": 0
+    },
+    "dated_archive_hashes_match": true,
+    "prior_latest_preserved": true,
+    "pending_files_scanned": 24,
+    "no_configured_secrets_or_cohort_identifiers_found": true,
+    "documentation_links_checked": 9
+  },
+  "preservation_fingerprints": {
+    "public.artists": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "public.snapshots": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "public.artist_observations": {
+      "rows": 0,
+      "fingerprint": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "public.collection_runs": {
+      "rows": 5,
+      "fingerprint": "a08a8642e05074d0007eb826604aaba2"
+    },
+    "pilot_private.pilots": {
+      "rows": 1,
+      "fingerprint": "e44979265a07d93faf6c6381296de76b"
+    },
+    "pilot_private.accounts": {
+      "rows": 20,
+      "fingerprint": "4bd71a9a9f393ff0de20ca523cda9c59"
+    },
+    "pilot_private.polls": {
+      "rows": 980,
+      "fingerprint": "41b8d7c3509ffd3ced8771fe509b7755"
+    },
+    "pilot_private.requests": {
+      "rows": 744,
+      "fingerprint": "466b1c4a19e2746b9dab11c361f15d21"
+    },
+    "pilot_private.events": {
+      "rows": 566,
+      "fingerprint": "a856bd805b0ff92c658b36e44f5a69f0"
+    },
+    "pilot_private.sightings": {
+      "rows": 1126,
+      "fingerprint": "c89a4c85a0feea5a7770accf02d20f1f"
+    }
+  },
+  "limitations": "Pattern/known-value scans are not a universal secret detector; private mappings and raw responses were not exported."
+}

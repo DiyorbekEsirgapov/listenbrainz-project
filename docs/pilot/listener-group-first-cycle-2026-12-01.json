@@ -1,0 +1,618 @@
+{
+  "initialized": true,
+  "pilot_id": "a6134bc9-0880-4113-8bab-3cd217cfcdde",
+  "cohort_version": "leader-approved-20-screened-18-November",
+  "purpose": "feasibility_only",
+  "assessed": false,
+  "reported_at_utc": "2026-12-01T16:58:50.537Z",
+  "pilot_start_utc": "2026-12-01T16:56:29.562Z",
+  "pilot_end_utc": "2026-12-02T16:56:29.562Z",
+  "elapsed_seconds": 140.975,
+  "time_window_closed": false,
+  "pilot_complete": false,
+  "protocol_finished_at": null,
+  "reconciliation_due_utc": "2026-12-02T17:06:29.562Z",
+  "final_reconciliation_complete": false,
+  "accounts": 20,
+  "contributing_accounts": 0,
+  "unique_eligible_listens": 0,
+  "event_time_range": null,
+  "distinct_identifiable_artist_entities": 0,
+  "distinct_credited_name_strings": 0,
+  "distinct_unresolved_credited_names": 0,
+  "identifier_coverage": {
+    "missing_artist_id_listens": 0,
+    "missing_artist_id_percentage": null,
+    "mapped_artist_id_listens": 0,
+    "submitted_only_artist_id_listens": 0,
+    "multi_artist_listens": 0,
+    "missing_recording_msid_listens": 0,
+    "missing_recording_mbid_listens": 0
+  },
+  "most_active_account": null,
+  "per_account": [
+    {
+      "pseudonym": "P01",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:31.051Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P02",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:31.976Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P03",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:34.397Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P04",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:36.860Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P05",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:39.272Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P06",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:41.703Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P07",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:44.148Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P08",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:46.572Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P09",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:48.997Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P10",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:51.420Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P11",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:53.834Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P12",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:56.248Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P13",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:56:58.646Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P14",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:01.102Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P15",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:03.539Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P16",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:05.977Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P17",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:08.593Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P18",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:11.449Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P19",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:13.877Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    },
+    {
+      "pseudonym": "P20",
+      "listens": 0,
+      "percentage": 0,
+      "activity": "no_eligible_activity_observed",
+      "request_failures": 0,
+      "account_not_found_responses": 0,
+      "last_http_status": 200,
+      "covered_until": "2026-12-01T16:57:16.347Z",
+      "complete_polls": 1,
+      "quiet_polls": 1,
+      "failed_polls": 0,
+      "uncertain_polls": 0,
+      "missed_polls": 0,
+      "overdue_unattempted_polls": 0,
+      "recovered_intervals": 0,
+      "unresolved_gaps": [],
+      "current_coverage_unknown": false,
+      "reconciliation": null,
+      "per_utc_day": [
+        {
+          "utc_day": "2026-12-01",
+          "listens": 0,
+          "partial_day": true
+        }
+      ]
+    }
+  ],
+  "per_utc_day": [
+    {
+      "utc_day": "2026-12-01",
+      "listens": 0,
+      "partial_day": true
+    }
+  ],
+  "health": {
+    "requests": 20,
+    "validated_requests": 20,
+    "failures": 0,
+    "interrupted_requests": 0,
+    "rate_limited_requests": 0,
+    "duplicate_retrievals": 0,
+    "retrieval_sightings": 0,
+    "successful_pages": 20,
+    "pagination_uncertain_polls": 0,
+    "missed_polls": 0,
+    "recovered_intervals": 0,
+    "unresolved_gaps": 0,
+    "composite_identity_ambiguous_events": 0,
+    "recorded_worker_pid": null,
+    "heartbeat_at": "2026-12-01T16:57:18.821Z",
+    "stop_requested": false
+  },
+  "worked_deduplication_example": {
+    "evidence": "synthetic worked example; not a claim about live data",
+    "unique_listens": 1,
+    "retrievals": 2,
+    "explanation": "Same account + event second + recording identity on requests R1 and R2 => one event and two sighting rows; tested with fixtures."
+  },
+  "limitations": [
+    "This is an authorized 24-hour feasibility pilot, not assessed collection. Amendment and pilot results require module-leader approval before assessed collection; cutoff remains 6 December.",
+    "Similarity-based cohort selection is biased; possible shared account ownership means accounts are not proven independent listeners.",
+    "Accounts were screened on 18 November; continuing activity is unverified. Zero observed activity is not proof of inactivity when coverage is unknown.",
+    "No documented unique source listen-event ID: composite identities are conservative counts; identical same-second same-recording events can be indistinguishable. Collisions and metadata variants are flagged.",
+    "Each collaboration contributes once to each available artist MBID, but remains one listen. Credited-name strings are not merged into artist entities. Submitted IDs are unverified; mapped IDs are preferred.",
+    "Polling is every 30 minutes with one-hour overlap; restart failures expand recovery from the last complete checkpoint. Recovered event coverage does not erase a missed poll.",
+    "Final reconciliation re-queries only the original event window after ten minutes. Arrivals after the actual reconciliation request, source deletions, capped pagination and saturated seconds may remain unrecoverable.",
+    "Pseudonyms are not a guarantee of anonymity. Public output contains pseudonyms and aggregates, not mappings or individual raw events.",
+    "Feasibility is not inferred from row count; coverage, sustained contributions, dominance, identifier coverage and approval must be reviewed."
+  ],
+  "polling_worker_active": false
+}

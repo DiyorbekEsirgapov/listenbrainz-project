@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-12-02T17:22:09.365Z",
+  "files": {
+    "docs/pilot/listener-group-final-2026-12-02.json": "18486b5c59f1f0e3fd1ac9b8064aa2d9b326bc912c10c88edbe278c363f7f901",
+    "docs/pilot/listener-group-review-2026-12-02.json": "16c722a1fbf3b647db6a9c0d86fd2fcecbda5dbd9d86e2f965b5af174d2736a4"
+  },
+  "existing_latest_sha256": "6d18127b58e784a5a1cc6c393bf8c7804584cddfd986b723669d5ce73498f60c",
+  "archive_policy": "Dated files created exclusively; existing latest report not overwritten."
+}

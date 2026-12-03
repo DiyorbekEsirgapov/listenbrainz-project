@@ -14,7 +14,15 @@
     "snapshot:latest": "npm run build && node dist/collector-cli.js latest",
     "test:collector": "npm run build && node --test dist/tests/collector.test.js",
     "secrets:check": "node scripts/check-secrets.cjs",
-    "source:diagnose": "npm run build && node dist/diagnose-source.js"
+    "source:diagnose": "npm run build && node dist/diagnose-source.js",
+    "pilot:init": "npm run build && node dist/pilot-cli.js init",
+    "pilot:start": "npm run build && node dist/pilot-cli.js start",
+    "pilot:run": "npm run build && node dist/pilot-cli.js run",
+    "pilot:once": "npm run build && node dist/pilot-cli.js once",
+    "pilot:status": "npm run build && node dist/pilot-cli.js status",
+    "pilot:report": "npm run build && node dist/pilot-cli.js report",
+    "pilot:stop": "npm run build && node dist/pilot-cli.js stop",
+    "test:pilot": "npm run build && node --test dist/tests/pilot.test.js"
   },
   "engines": { "node": ">=24" },
   "dependencies": {

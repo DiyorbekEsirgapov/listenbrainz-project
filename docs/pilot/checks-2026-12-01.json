@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-12-01T17:05:39.740Z",
+  "purpose": "feasibility_only",
+  "assessed": false,
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "existing_collector_tests": 22,
+    "pilot_synthetic_tests": 12,
+    "existing_schema_checks": 80,
+    "migration_reapply": "001,002,003 skipped",
+    "assessed_fingerprints_unchanged": true,
+    "cohort_case_and_spelling_preserved": true,
+    "public_worktree_privacy_scan": "passed"
+  },
+  "first_cycle": {
+    "requests": 20,
+    "validated": 20,
+    "failures": 0,
+    "new_unique_listens": 0
+  },
+  "worker_observed": {
+    "active": true,
+    "pid": 18036,
+    "observed_at_utc": "2026-12-01T17:05:39.476Z"
+  },
+  "pilot_start_utc": "2026-12-01T16:56:29.562Z",
+  "pilot_end_utc": "2026-12-02T16:56:29.562Z",
+  "pilot_complete": false
+}

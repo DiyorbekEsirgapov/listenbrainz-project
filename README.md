@@ -5,6 +5,10 @@ Checkpoint 1 database schema, aligned with the approved collection rules by
 migration 002, plus a manual sitewide artist collector. No dashboard or
 machine-learning models are implemented.
 
+A separate, explicitly **non-assessed** 24-hour listener-group feasibility pilot
+is documented in [the pilot methodology](docs/pilot/listener-group-methodology.md).
+Its private storage and results never replace the sitewide assessed dataset.
+
 Submission overview: [Checkpoint 1](docs/checkpoints/checkpoint-1.md), including
 setup/retrieval commands, verified results and the incomplete fresh-data demo.
 
@@ -456,6 +460,51 @@ published snapshot, and the **fresh-data demonstration remains incomplete**.
 # Read run 16 and its first five artists without making HTTP requests:
 npm.cmd run source:diagnose -- --inspect-only
 ```
+
+## Separate listener-group feasibility pilot
+
+The module leader's pilot approval was reported by the student for the same
+20 accounts; it is not approval to begin assessed collection. The cutoff remains
+**6 December**, pending approval of the amendment and pilot results. All accounts
+are retained, including those with no observed activity or unknown coverage.
+
+```powershell
+npm.cmd run db:migrate
+npm.cmd run test:pilot
+npm.cmd run pilot:init
+npm.cmd run pilot:once
+npm.cmd run pilot:run
+```
+
+`pilot:init` initializes once or returns the same persisted window; `pilot:once`
+does one due cycle and exits; `pilot:run` keeps polling and resumes checkpoints.
+`pilot:start` combines initialization/resume with continuous polling. The
+machine must stay awake, PostgreSQL must run and internet must remain available.
+Collection does not continue after the worker process exits. No execution-policy
+change is required. In another terminal:
+
+```powershell
+npm.cmd run pilot:status
+npm.cmd run pilot:report
+npm.cmd run pilot:stop
+```
+
+Mappings/raw responses are private; `pilot:report` writes only pseudonymous
+aggregate results to `docs/pilot/listener-group-latest.json`. Do not publish
+`.pilot-private/` or database backups containing pilot identities. A fresh
+checkout intentionally lacks the private cohort file; supply the authorized
+mapping privately rather than adding it to source control.
+
+The actual event window is **2026-12-01T16:56:29.562Z to
+2026-12-02T16:56:29.562Z**, end exclusive. The first cycle made 20 validated
+HTTP-200 requests with no eligible new events in the initial short windows;
+this proves neither continuing inactivity nor feasibility. Final reconciliation
+is due ten minutes after window close and has not yet happened.
+
+See [methodology, rate/pagination/deduplication limits and exact commands](docs/pilot/listener-group-methodology.md),
+[dated initial evidence](docs/pilot/2026-12-01-listener-pilot-evidence.md),
+[pseudonymous first-cycle report](docs/pilot/listener-group-first-cycle-2026-12-01.json),
+and [AI-use record](docs/ai-use/2026-12-01.md).
 
 ## Credentials and version control
 

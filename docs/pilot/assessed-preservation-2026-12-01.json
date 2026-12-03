@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-01T16:58:51.062Z",
+  "assessed_tables_unchanged": true,
+  "tables": {
+    "artists": {
+      "rows": "0",
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "snapshots": {
+      "rows": "0",
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "artist_observations": {
+      "rows": "0",
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "collection_runs": {
+      "rows": "5",
+      "hash": "a08a8642e05074d0007eb826604aaba2"
+    }
+  }
+}
