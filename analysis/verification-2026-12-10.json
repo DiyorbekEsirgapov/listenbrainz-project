@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "purpose": "Pilot — feasibility only",
+  "method": "Independent Node cross-check of SQL aggregate scores; not an R execution result",
+  "original_artist_keys": 456,
+  "original_top_rank_ties": [
+    "mbid:107d0c22-d051-4d98-8206-4e14de02132a"
+  ],
+  "variants": {
+    "without_largest": {
+      "changed_or_absent": 455,
+      "absent": 80,
+      "top_rank_ties": [
+        "mbid:107d0c22-d051-4d98-8206-4e14de02132a"
+      ]
+    },
+    "equal_account_share": {
+      "changed_or_absent": 453,
+      "absent": 0,
+      "top_rank_ties": [
+        "mbid:eee14992-d2ab-4c46-b1e2-51080504ba50"
+      ]
+    },
+    "mapped_listens": {
+      "changed_or_absent": 431,
+      "absent": 85,
+      "top_rank_ties": [
+        "mbid:107d0c22-d051-4d98-8206-4e14de02132a"
+      ]
+    }
+  },
+  "R_execution": "blocked: Rscript not found in PATH or checked standard/local installation locations",
+  "checks": {
+    "analysis_tests": 2,
+    "pilot_tests": 12,
+    "collector_tests": 22,
+    "schema_checks": 80,
+    "build": "passed",
+    "archived_baseline": "matched 566 listens, 15 contributing accounts, 379 artist IDs, 86 missing IDs, 471 mapped listens, largest 140"
+  }
+}

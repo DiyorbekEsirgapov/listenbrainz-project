@@ -1,0 +1,8 @@
+Pilot — feasibility only
+Retrospective demonstration using reconciled counts, including events recovered after original forecast time.
+One model fit on hours 0–17 only. Lag 1/2/3 features use earlier observed hours. No refitting on test outcomes.
+Ridge minimises training squared error plus 10 * sum(beta^2), with training-only standardisation and an unpenalised intercept.
+Tree settings fixed: anova, maxdepth 2, minsplit 6, minbucket 3, cp .01, xval 0. Predictions clipped at zero, not rounded.
+All methods evaluated on the same eligible test hours. Unknown coverage excluded, never imputed as zero.
+Six test hours cannot establish reliable live performance. No parameter selection or assessed-data claim follows.
+rpart version: 4.1.27

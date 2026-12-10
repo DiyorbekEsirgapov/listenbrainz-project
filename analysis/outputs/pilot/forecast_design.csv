@@ -1,0 +1,2 @@
+"dataset_label","training_period_hours","training_rows","training_excluded","test_period_hours","test_rows","test_excluded","lags","ridge_lambda","tree_maxdepth","tree_minsplit","tree_minbucket","tree_cp","evaluation"
+"Pilot — feasibility only",18,15,3,6,6,0,"1,2,3",10,2,6,3,0.01,"retrospective reconciled counts; not live availability"

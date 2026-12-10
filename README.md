@@ -499,7 +499,9 @@ The actual event window is **2026-12-01T16:56:29.562Z to
 2026-12-02T16:56:29.562Z**, end exclusive. The first cycle made 20 validated
 HTTP-200 requests with no eligible new events in the initial short windows;
 this proves neither continuing inactivity nor feasibility. Final reconciliation
-is due ten minutes after window close and has not yet happened.
+subsequently completed on 2 December; use the dated final report and
+[module-leader summary](docs/pilot/2026-12-02-module-leader-summary.md), rather
+than the interim latest-file report, for the completed pilot evidence.
 
 See [methodology, rate/pagination/deduplication limits and exact commands](docs/pilot/listener-group-methodology.md),
 [dated initial evidence](docs/pilot/2026-12-01-listener-pilot-evidence.md),
@@ -516,3 +518,109 @@ rotate it; deleting the current file does not remove it from Git history.
 
 GitHub authentication should use `gh auth login --web` and the browser flow.
 Do not paste passwords or tokens into chat, source files, or command arguments.
+
+## Offline SQL and R analysis
+
+Read-only aggregate analysis of the completed pilot is available in
+[analysis/README.md](analysis/README.md), including exact PowerShell commands,
+ranking denominators, archived-total verification and verified R installation
+commands. Pilot and future assessed aggregate inputs use separate directories.
+No live collection is started by the analysis commands.
+
+Run the existing pilot aggregates offline in PowerShell:
+
+```powershell
+# Try PATH first, then the verified per-user installation.
+$rExecutable = Get-Command Rscript.exe -ErrorAction SilentlyContinue |
+    Select-Object -First 1 -ExpandProperty Source
+if (-not $rExecutable) {
+    $rExecutable = Join-Path $env:LOCALAPPDATA 'Programs/R/R-4.6.2/bin/Rscript.exe'
+}
+if (-not (Test-Path -LiteralPath $rExecutable)) {
+    # List installed candidates; use one of the returned full paths above.
+    Get-ChildItem "$env:LOCALAPPDATA/Programs/R", 'C:/Program Files/R' `
+        -Filter Rscript.exe -Recurse -ErrorAction SilentlyContinue |
+        Select-Object -ExpandProperty FullName
+    throw 'Set $rExecutable to an installed Rscript.exe path, then rerun.'
+}
+$rExecutable
+# Session-only Windows UTF-8 locale; no execution-policy change.
+$env:LC_ALL = 'English_United States.utf8'
+& $rExecutable --version
+& $rExecutable analysis/analyse.R --self-test
+& $rExecutable analysis/analyse.R analysis/inputs/pilot analysis/outputs/pilot
+& $rExecutable analysis/check-outputs.R
+```
+
+These commands generate five charts plus aggregate tables, labelled **Pilot —
+feasibility only**, without contacting the API or PostgreSQL. See the
+[draft analysis checkpoint](docs/checkpoints/analysis-draft-2026-12-10.md)
+for actual results, chart links, counting rules and remaining limitations.
+
+## Local aggregate dashboard — Pilot — feasibility only
+
+```powershell
+npm.cmd run dashboard
+# Open http://127.0.0.1:4173 ; Ctrl+C stops the dashboard.
+```
+
+The dashboard reads only the generated pilot aggregate tables and five PNGs.
+It binds to this machine's loopback interface and makes no API/database calls.
+No `.env`, PostgreSQL, private mappings or npm dependencies are needed to launch
+it: Node.js 24+ is sufficient (`node dashboard/server.cjs` also works).
+If outputs are missing, use the R commands above; the page displays them too.
+
+```powershell
+npm.cmd run test:dashboard
+npm.cmd run test:clean-dashboard -- "$rExecutable"
+```
+
+The clean-copy check requires the installed R executable but copies only
+allowlisted scripts and permitted aggregates into a fresh temporary directory.
+It regenerates all five charts and verifies dashboard responses without private
+configuration. The working-tree analysis/dashboard is not committed yet, so a
+clone at current HEAD does not include it. See the
+[draft four-checkpoint evidence table](docs/checkpoints/four-checkpoint-draft-2026-12-10.md)
+for actual commits, tested commands and honest remaining gaps, including the
+unavailable browser automation host. Pilot and assessed paths remain separate;
+this dashboard deliberately serves only pilot evidence.
+
+## Checkpoint 3 next-hour forecast — Pilot — feasibility only
+
+The additional forecast panel keeps the original five charts and compares
+persistence, fixed Ridge and a shallow tree using the same three earlier-hour
+lags. It is **retrospective**, based on reconciled counts, including events
+recovered after the original prediction time. Six test hours do not establish
+reliable live performance. See the [forecast draft](docs/checkpoints/checkpoint-3-forecast-draft-2026-12-10.md)
+for fixed settings, actual 15 training/6 test rows, exclusions and metrics.
+
+```powershell
+$r = Join-Path $env:LOCALAPPDATA 'Programs/R/R-4.6.2/bin/Rscript.exe'
+$env:LC_ALL = 'English_United States.utf8'
+node scripts/export-pilot-coverage.cjs
+& $r analysis/forecast.R --self-test
+& $r analysis/forecast.R analysis/inputs/pilot analysis/outputs/pilot
+& $r analysis/check-forecast.R
+npm.cmd run test:dashboard
+npm.cmd run test:clean-dashboard -- "$r"
+npm.cmd run dashboard
+```
+
+Coverage flags come from the permitted archived final report, not a live query.
+Unknown coverage is excluded rather than counted as zero. R's recommended
+`rpart` package (4.1.27 in the verified installation) is needed for the tree;
+Ridge uses base R, with no additional package. Assessed inputs are not accepted
+by this pilot forecast script. No credentials or private listening histories
+are needed; the clean-copy check also generates and verifies the forecast.
+
+[Checkpoint 3 local review record (11 December)](docs/checkpoints/checkpoint-3-review-2026-12-11.md)
+documents display-only two-decimal predictions, initial lag exclusions and the
+staged-index reproduction check:
+
+```powershell
+npm.cmd run test:staged-checkpoint -- "$r"
+```
+
+Stage the intended safe checkpoint files before running that command. It tests
+an isolated copy of exactly the staged source, regenerates both R analyses and
+verifies forecast HTTP delivery without private configuration or PostgreSQL.

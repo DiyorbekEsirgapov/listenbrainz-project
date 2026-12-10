@@ -1,0 +1,7 @@
+"dataset_label","hour_index","actual","persistence","ridge","shallow_tree"
+"Pilot — feasibility only",18,0,3,15.1684949865639,19.25
+"Pilot — feasibility only",19,6,0,15.5036431811077,19.25
+"Pilot — feasibility only",20,15,6,15.6153802897641,19.25
+"Pilot — feasibility only",21,19,15,16.4037080352881,19.25
+"Pilot — feasibility only",22,13,19,17.0419503605563,11
+"Pilot — feasibility only",23,32,13,16.6381222487149,11

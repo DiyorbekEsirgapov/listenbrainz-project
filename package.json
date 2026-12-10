@@ -22,9 +22,17 @@
     "pilot:status": "npm run build && node dist/pilot-cli.js status",
     "pilot:report": "npm run build && node dist/pilot-cli.js report",
     "pilot:stop": "npm run build && node dist/pilot-cli.js stop",
-    "test:pilot": "npm run build && node --test dist/tests/pilot.test.js"
+    "test:pilot": "npm run build && node --test dist/tests/pilot.test.js",
+    "analysis:export": "npm run build && node dist/analysis-export.js",
+    "test:analysis": "npm run build && node --test dist/tests/analysis.test.js",
+    "dashboard": "node dashboard/server.cjs",
+    "test:dashboard": "node --test dashboard/dashboard.test.cjs",
+    "test:clean-dashboard": "node scripts/verify-clean-dashboard.cjs",
+    "test:staged-checkpoint": "node scripts/verify-staged-checkpoint.cjs"
   },
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "dependencies": {
     "dotenv": "^17.0.0",
     "pg": "^8.16.0"

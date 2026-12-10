@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "label": "Pilot — feasibility only",
+  "base_commit": "8a42aa381ce3f3d7d64b99baabc73085d7363839",
+  "analysis_dashboard_commit": null,
+  "tests": {
+    "dashboard": 3,
+    "analysis": 2,
+    "pilot": 12,
+    "collector": 22,
+    "schema_checks": 80,
+    "typescript": "passed",
+    "R_self_test": "passed",
+    "R_output_assertions": "passed",
+    "clean_copy_reproduction": "passed",
+    "javascript_syntax": "passed"
+  },
+  "browser_render_review": "blocked: browser access host unavailable; HTTP/content tests passed",
+  "clean_copy_scope": "Explicit allowlisted current-working-tree copy, not a clone of committed HEAD",
+  "figures": [
+    {
+      "path": "analysis/outputs/pilot/hourly_activity.png",
+      "bytes": 10086,
+      "sha256": "a241a3db72d107278e8b3b5b12412da2f2a0150513c7c3295dac9003172415ab"
+    },
+    {
+      "path": "analysis/outputs/pilot/account_contributions.png",
+      "bytes": 10154,
+      "sha256": "8f17d6dee5062fe89faab3419458a0cd837ff63d4586966bdc52993df61e68d2"
+    },
+    {
+      "path": "analysis/outputs/pilot/identifier_coverage.png",
+      "bytes": 6528,
+      "sha256": "17b9177658ecd6dd963c52cce26223f3526ec4f165225cd04b2f0c9de9541ea8"
+    },
+    {
+      "path": "analysis/outputs/pilot/ranking_sensitivity.png",
+      "bytes": 12791,
+      "sha256": "d6c62c41ea6f666605ee20ed8137154442679f93f464e881a5a50c159483878b"
+    },
+    {
+      "path": "analysis/outputs/pilot/top10_artists.png",
+      "bytes": 17328,
+      "sha256": "7a3632f1685300f143bba5f96d8b6c724b479b049f7925a45b3112bedab5988c"
+    }
+  ],
+  "source_data": "Existing permitted aggregate CSV files only; no live collection",
+  "dashboard_process": "Smoke-test server stopped; launch with npm.cmd run dashboard",
+  "privacy_review": {
+    "pending_text_files_checked": 37,
+    "configured_secret_or_cohort_matches": 0,
+    "private_configuration_excluded": true
+  }
+}

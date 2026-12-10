@@ -1,0 +1,4 @@
+"dataset_label","method","eligible_test_hours","MAE_listens","RMSE_listens"
+"Pilot — feasibility only","persistence",6,7.83333333333333,9.47804480540862
+"Pilot — feasibility only","ridge",6,7.88127308899816,9.8306201016765
+"Pilot — feasibility only","shallow_tree",6,10,12.9695155396543
