@@ -1,0 +1,10 @@
+{
+  "label": "Synthetic integration evidence — not real listens",
+  "total": 3,
+  "dashboard_total": 3,
+  "client_rendered_total": 3,
+  "figures_loaded": 5,
+  "aggregation_and_R": "passed",
+  "dashboard_HTTP": "passed",
+  "client_DOM_harness": "passed; not browser layout verification"
+}

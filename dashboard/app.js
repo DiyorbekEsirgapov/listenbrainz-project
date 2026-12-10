@@ -1,5 +1,6 @@
 'use strict';
-const label='Pilot — feasibility only';
+const synthetic=document.documentElement.dataset.datasetKind==='synthetic';
+const label=synthetic?'Synthetic integration evidence — not real listens':'Pilot — feasibility only';
 function node(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}
 function table(rows){const t=node('table');if(!rows.length)return t;const head=node('tr');for(const k of Object.keys(rows[0]))head.append(node('th',k.replaceAll('_',' ')));const thead=node('thead');thead.append(head);t.append(thead);const body=node('tbody');for(const r of rows){const tr=node('tr');for(const v of Object.values(r))tr.append(node('td',v));body.append(tr);}t.append(body);const wrap=node('div');wrap.className='table-scroll';wrap.append(t);return wrap;}
 function section(title){const s=node('section');s.append(node('h2',title+' · '+label));document.getElementById('views').append(s);return s;}
@@ -18,11 +19,12 @@ async function forecastPanel(){
   }catch{s.append(node('p','Forecast unavailable. Regenerate with Rscript analysis/forecast.R analysis/inputs/pilot analysis/outputs/pilot using the Windows UTF-8 locale.'));}
 }
 fetch('/api/pilot').then(async response=>{const d=await response.json();document.getElementById('commands').textContent=d.regenerate;if(!response.ok)throw new Error(d.error);
-  const status=document.getElementById('status');status.textContent='Saved pilot aggregates loaded. Collection is not running from this dashboard.';
+  const status=document.getElementById('status');status.textContent=synthetic?'Synthetic integration aggregates loaded. No live collection.':'Saved pilot aggregates loaded. Collection is not running from this dashboard.';
   const summary=section('Overview'),totals=d.tables.verified_totals[0];
   const cards=node('div');cards.className='cards';for(const [key,value] of Object.entries(totals)){const card=node('div');card.append(node('strong',value),node('span',key.replaceAll('_',' ')));cards.append(card);}summary.append(cards);
   const leaders=section('Ranking leaders');leaders.append(table(d.tables.ranking_leaders));
   const names={hourly_activity:'Hourly activity',account_contributions:'Account contributions',identifier_coverage:'Artist-ID coverage',ranking_sensitivity:'Ranking sensitivity',top10_artists:'Top artists'};
   for(const key of d.figures){const s=section(names[key]);if(d.missing_figures.includes(key)){s.append(node('p','Figure missing. Use the regeneration commands below.'));}else{const img=node('img');img.src='/figures/'+key+'.png';img.alt=names[key]+' — '+label;s.append(img);}if(d.tables[key])s.append(table(d.tables[key]));if(key==='ranking_sensitivity')s.append(table(d.tables.ranking_changes));}
-  await forecastPanel();
+  if(synthetic)section('Synthetic scope').append(node('p','Only three synthetic events: no forecast evaluation is attempted. This demonstration does not replace the pilot analysis.'));
+  else await forecastPanel();
 }).catch(error=>{document.getElementById('status').textContent=label+' — '+error.message;});

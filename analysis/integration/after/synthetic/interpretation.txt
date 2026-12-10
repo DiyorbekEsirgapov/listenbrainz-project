@@ -1,0 +1,12 @@
+Synthetic integration evidence — not real listens
+Event window: 2020-01-01T00:00:00.000Z to 2020-01-02T00:00:00.000Z (end exclusive)
+Original share: artist listen credits / all unique eligible listens; unresolved credited strings retained separately.
+Without largest: remove the largest account (ties: pseudonym ascending); divide by remaining eligible listens.
+Equal accounts: mean over all active accounts of artist credits / that account's total listens, including unresolved listens.
+Mapped: retain mapped artist IDs only; divide by listens with at least one mapped artist ID; submitted-only and unresolved excluded.
+A multi-artist listen contributes once to each distinct available artist ID. Shares can sum above 100%.
+Ranks use competition ties (1,1,3); zero scores mean absent, not last place. Positive rank change means improvement.
+Mapped restriction changes both population and identity quality; compare missing ranks as exclusions, not evidence of unpopularity.
+Ambiguous composite events are retained as archived; counts are operational identities, not corrected ground truth.
+Hourly counts use elapsed hours from start, not unequal partial calendar-day comparisons.
+No inference of feasibility or representativeness from rankings alone; coverage, cohort bias and possible shared ownership remain limits.

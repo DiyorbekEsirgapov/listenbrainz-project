@@ -1,0 +1,25 @@
+{
+  "label": "Synthetic integration evidence — not real listens",
+  "fictional_event_window": true,
+  "response": {
+    "payload": {
+      "user_id": "synthetic_cp4_01",
+      "count": 1,
+      "listens": [
+        {
+          "listened_at": 1577854800,
+          "recording_msid": "00000000-0000-4000-8000-000000000005",
+          "track_metadata": {
+            "artist_name": "SYNTHETIC Artist",
+            "track_name": "SYNTHETIC Track 5",
+            "mbid_mapping": {
+              "artist_mbids": [
+                "11111111-1111-4111-8111-111111111111"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

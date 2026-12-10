@@ -34,6 +34,12 @@ test('Forecast panel serves six common test targets, three metrics and separate 
   assert.equal((await fetch(base+'/figures/'+d.figure+'.png')).status,200);
  });
 });
+test('Synthetic mode rejects pilot-labelled tables instead of mixing datasets',async()=>{
+ const server=createDashboard(path.resolve(__dirname,'..'),{synthetic:true,outputDirectory:path.resolve(__dirname,'../analysis/outputs/pilot')});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ try{const response=await fetch('http://127.0.0.1:'+server.address().port+'/api/pilot');assert.equal(response.status,422);assert.equal((await response.json()).label,'Synthetic integration evidence — not real listens');}
+ finally{await new Promise(r=>server.close(r));}
+});
 test('Missing outputs give actionable offline command; wrong dataset label is rejected',async()=>{
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'lb-dashboard-test-'));
  try{await running(root,async base=>{const response=await fetch(base+'/api/pilot');assert.equal(response.status,503);assert.match((await response.json()).regenerate,/analysis\/analyse.R/);

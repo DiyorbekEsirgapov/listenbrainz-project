@@ -624,3 +624,25 @@ npm.cmd run test:staged-checkpoint -- "$r"
 Stage the intended safe checkpoint files before running that command. It tests
 an isolated copy of exactly the staged source, regenerates both R analyses and
 verifies forecast HTTP delivery without private configuration or PostgreSQL.
+
+## Checkpoint 4 — synthetic integration demonstration
+
+```powershell
+$r = Join-Path $env:LOCALAPPDATA 'Programs/R/R-4.6.2/bin/Rscript.exe'
+$env:LC_ALL = 'English_United States.utf8'
+npm.cmd run integration:synthetic -- "$r"
+npm.cmd run dashboard:synthetic
+# Review http://127.0.0.1:4174 ; Ctrl+C stops it.
+```
+
+This creates and removes a disposable PostgreSQL cluster/database using installed
+PostgreSQL 17 tools; it does not use project records or change existing database
+privileges. Synthetic evidence goes only to `analysis/integration/`. Actual
+verified totals were **2 → 3 → 3**: adding the fixture increased the total once;
+retrieving it again preserved both request sightings without duplication.
+Every synthetic view/output is labelled **Synthetic integration evidence — not
+real listens**. Default pilot dashboard and outputs remain separate.
+See [the Checkpoint 4 record](docs/checkpoints/checkpoint-4-integration-2026-12-11.md)
+for exact commands, provenance checks, tests, isolation, the user-confirmed
+browser review and remaining live-source gaps. This is synthetic evidence,
+not assessed data.

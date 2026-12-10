@@ -24,7 +24,7 @@ read <- function(name) read.csv(file.path(input, paste0(name, ".csv")), check.na
 m <- read("metadata"); s <- read("summary"); a <- read("accounts")
 h <- read("hourly"); artists <- read("artists")
 if (normalizePath(input, mustWork = TRUE) == normalizePath(output, mustWork = FALSE)) stop("Separate input and output directories required")
-stopifnot(nrow(m) == 1, m$contract_version == 1, m$dataset_kind %in% c("pilot", "assessed"),
+stopifnot(nrow(m) == 1, m$contract_version == 1, m$dataset_kind %in% c("pilot", "assessed", "synthetic"),
           nrow(s) == 1, s$unique_listens > 0, s$contributing_accounts > 1,
           sum(a$listens) == s$unique_listens, sum(h$listens) == s$unique_listens,
           !anyDuplicated(artists$artist_key), all(artists$listens > 0),
@@ -36,7 +36,7 @@ start <- as.POSIXct(m$start_utc, format = "%Y-%m-%dT%H:%M:%OSZ", tz = "UTC")
 end <- as.POSIXct(m$end_utc, format = "%Y-%m-%dT%H:%M:%OSZ", tz = "UTC")
 duration <- as.numeric(difftime(end, start, units = "hours"))
 stopifnot(is.finite(duration), duration > 0, identical(as.integer(h$hour_index), seq.int(0L, ceiling(duration)-1L)))
-label <- if (m$dataset_kind == "pilot") "Pilot — feasibility only" else "Assessed — approved input"
+label <- if (m$dataset_kind == "synthetic") "Synthetic integration evidence — not real listens" else if (m$dataset_kind == "pilot") "Pilot — feasibility only" else "Assessed — approved input"
 if (m$dataset_kind == "pilot") stopifnot(duration == 24, nrow(h) == 24)
 dir.create(output, recursive = TRUE, showWarnings = FALSE)
 # Every exported table carries its dataset label, including pilot tables.

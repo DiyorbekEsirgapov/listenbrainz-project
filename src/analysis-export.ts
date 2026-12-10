@@ -17,6 +17,12 @@ export function csv(rows:Record<string,unknown>[]):string {
   const cell=(v:unknown)=>`"${String(v??'').replaceAll('"','""')}"`;
   return [keys.map(cell).join(','),...rows.map(r=>keys.map(k=>cell(r[k])).join(','))].join('\n')+'\n';
 }
+export async function queryAggregates(db:Client,id:string) {
+  const queries=sections(await readFile(resolve('analysis/sql/pilot-aggregates.sql'),'utf8'));
+  const tables:Record<string,Record<string,unknown>[]>={};
+  for(const [name,sql] of queries) tables[name]=(await db.query(sql,[id])).rows;
+  return tables;
+}
 export async function exportPilot(id:string,out:string) {
   if(!/^[0-9a-f-]{36}$/i.test(id)) throw new Error('Explicit pilot UUID required');
   const db=new Client({connectionTimeoutMillis:5000});
@@ -25,9 +31,7 @@ export async function exportPilot(id:string,out:string) {
     await db.query("SET LOCAL statement_timeout='30s'");
     const p=(await db.query('SELECT starts_at,ends_at,finished_at FROM pilot_private.pilots WHERE pilot_id=$1',[id])).rows[0];
     if(!p?.finished_at) throw new Error('Completed pilot required');
-    const queries=sections(await readFile(resolve('analysis/sql/pilot-aggregates.sql'),'utf8'));
-    const tables:Record<string,Record<string,unknown>[]>={};
-    for(const [name,sql] of queries) tables[name]=(await db.query(sql,[id])).rows;
+    const tables=await queryAggregates(db,id);
     const archivePath=resolve('docs/pilot/listener-group-final-2026-12-02.json');
     const raw=await readFile(archivePath,'utf8'),archive=JSON.parse(raw),s=tables.summary[0];
     if(id!==archive.pilot_id) throw new Error('Pilot has no matching archived baseline');

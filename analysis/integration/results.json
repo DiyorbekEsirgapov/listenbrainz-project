@@ -1,0 +1,69 @@
+{
+  "label": "Synthetic integration evidence — not real listens",
+  "started_at_utc": "2026-12-10T20:01:45.762Z",
+  "finished_at_utc": "2026-12-10T20:01:51.061Z",
+  "database_isolation": "new disposable cluster and checkpoint4_synthetic database; project database never connected",
+  "fictional_window": {
+    "start": "2020-01-01T00:00:00.000Z",
+    "end": "2020-01-02T00:00:00.000Z"
+  },
+  "before": {
+    "label": "Synthetic integration evidence — not real listens",
+    "total": 2,
+    "dashboard_total": 2,
+    "client_rendered_total": 2,
+    "figures_loaded": 5,
+    "aggregation_and_R": "passed",
+    "dashboard_HTTP": "passed",
+    "client_DOM_harness": "passed; not browser layout verification"
+  },
+  "after": {
+    "label": "Synthetic integration evidence — not real listens",
+    "total": 3,
+    "dashboard_total": 3,
+    "client_rendered_total": 3,
+    "figures_loaded": 5,
+    "aggregation_and_R": "passed",
+    "dashboard_HTTP": "passed",
+    "client_DOM_harness": "passed; not browser layout verification"
+  },
+  "duplicate": {
+    "label": "Synthetic integration evidence — not real listens",
+    "total": 3,
+    "dashboard_total": 3,
+    "client_rendered_total": 3,
+    "figures_loaded": 5,
+    "aggregation_and_R": "passed",
+    "dashboard_HTTP": "passed",
+    "client_DOM_harness": "passed; not browser layout verification"
+  },
+  "new_fixture": {
+    "request_id": "3",
+    "added": 1
+  },
+  "repeat_fixture": {
+    "request_id": "4",
+    "added": 0
+  },
+  "provenance": {
+    "unique_events": 1,
+    "distinct_requests": 2,
+    "sightings": 2,
+    "response_hashes_valid": true,
+    "event_hashes_valid": true,
+    "sighting_hashes_valid": true
+  },
+  "checks": [
+    "existing validator + transactional store + JSONB request hashing",
+    "SQL aggregates + existing R analysis at all three stages",
+    "dashboard API, client DOM renderer, homepage, script and five figure HTTP checks at all three stages",
+    "duplicate retains two request sightings and one unique event",
+    "original pilot input/output hashes unchanged"
+  ],
+  "limitations": [
+    "Browser-rendered dashboard not verified; HTTP/content verified",
+    "Synthetic fixture does not prove live API, pagination, availability or assessed feasibility",
+    "Forecast not evaluated on three synthetic events"
+  ],
+  "cleanup": "confirmed: disposable server stopped and temporary cluster removed"
+}

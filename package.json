@@ -28,7 +28,9 @@
     "dashboard": "node dashboard/server.cjs",
     "test:dashboard": "node --test dashboard/dashboard.test.cjs",
     "test:clean-dashboard": "node scripts/verify-clean-dashboard.cjs",
-    "test:staged-checkpoint": "node scripts/verify-staged-checkpoint.cjs"
+    "test:staged-checkpoint": "node scripts/verify-staged-checkpoint.cjs",
+    "integration:synthetic": "npm run build && node scripts/checkpoint4-integration.cjs",
+    "dashboard:synthetic": "node dashboard/server.cjs --synthetic"
   },
   "engines": {
     "node": ">=24"
